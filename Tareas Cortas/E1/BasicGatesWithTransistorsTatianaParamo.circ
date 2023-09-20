@@ -153,21 +153,26 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
     <wire from="(190,630)" to="(320,630)"/>
     <wire from="(80,610)" to="(300,610)"/>
     <wire from="(80,610)" to="(300,610)"/>
-    <comp lib="0" loc="(230,390)" name="Tunnel">
-      <a name="label" val="B"/>
-    </comp>
-    <comp lib="0" loc="(190,730)" name="Ground"/>
     <comp lib="1" loc="(280,380)" name="AND Gate"/>
-    <comp lib="0" loc="(190,600)" name="Transistor">
-      <a name="type" val="n"/>
-      <a name="facing" val="south"/>
-    </comp>
     <comp lib="0" loc="(190,540)" name="Transistor">
       <a name="type" val="n"/>
       <a name="facing" val="south"/>
     </comp>
-    <comp lib="0" loc="(120,520)" name="Tunnel">
-      <a name="label" val="A"/>
+    <comp lib="0" loc="(190,730)" name="Ground"/>
+    <comp lib="7" loc="(127,450)" name="Text">
+      <a name="text" val="Pull Up Network"/>
+    </comp>
+    <comp lib="0" loc="(270,320)" name="Tunnel">
+      <a name="label" val="R"/>
+    </comp>
+    <comp lib="0" loc="(190,480)" name="Power"/>
+    <comp lib="7" loc="(207,556)" name="Text">
+      <a name="text" val="x"/>
+      <a name="font" val="Dialog plain 20"/>
+    </comp>
+    <comp lib="0" loc="(210,660)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="gate" val="br"/>
     </comp>
     <comp lib="0" loc="(90,310)" name="Pin">
       <a name="tristate" val="false"/>
@@ -175,35 +180,43 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
       <a name="label" val="A"/>
       <a name="labelloc" val="south"/>
     </comp>
-    <comp lib="0" loc="(210,660)" name="Transistor">
-      <a name="facing" val="north"/>
-      <a name="gate" val="br"/>
-    </comp>
-    <comp lib="0" loc="(320,630)" name="Tunnel">
-      <a name="facing" val="west"/>
-      <a name="label" val="R"/>
-    </comp>
-    <comp lib="7" loc="(243,768)" name="Text">
-      <a name="text" val="Pull Down Network"/>
-    </comp>
     <comp lib="0" loc="(170,660)" name="Transistor">
       <a name="facing" val="north"/>
-    </comp>
-    <comp lib="0" loc="(270,680)" name="Tunnel">
-      <a name="facing" val="west"/>
-      <a name="label" val="B"/>
-    </comp>
-    <comp lib="0" loc="(270,320)" name="Tunnel">
-      <a name="label" val="R"/>
     </comp>
     <comp lib="0" loc="(160,310)" name="Tunnel">
       <a name="facing" val="west"/>
       <a name="label" val="A"/>
     </comp>
-    <comp lib="0" loc="(190,480)" name="Power"/>
     <comp lib="7" loc="(189,686)" name="Text">
       <a name="text" val="x"/>
       <a name="font" val="Dialog plain 20"/>
+    </comp>
+    <comp lib="7" loc="(261,423)" name="Text">
+      <a name="text" val="R = A x B"/>
+    </comp>
+    <comp lib="0" loc="(230,370)" name="Tunnel">
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(120,580)" name="Tunnel">
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(270,680)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(190,600)" name="Transistor">
+      <a name="type" val="n"/>
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="0" loc="(330,380)" name="Probe">
+      <a name="facing" val="west"/>
+    </comp>
+    <comp lib="7" loc="(243,768)" name="Text">
+      <a name="text" val="Pull Down Network"/>
+    </comp>
+    <comp lib="0" loc="(320,630)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="R"/>
     </comp>
     <comp lib="0" loc="(320,320)" name="Pin">
       <a name="facing" val="west"/>
@@ -212,37 +225,24 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
       <a name="label" val="R"/>
       <a name="labelloc" val="south"/>
     </comp>
-    <comp lib="0" loc="(120,580)" name="Tunnel">
-      <a name="label" val="B"/>
-    </comp>
-    <comp lib="0" loc="(110,680)" name="Tunnel">
-      <a name="label" val="A"/>
-    </comp>
-    <comp lib="7" loc="(207,556)" name="Text">
-      <a name="text" val="x"/>
-      <a name="font" val="Dialog plain 20"/>
-    </comp>
-    <comp lib="7" loc="(261,423)" name="Text">
-      <a name="text" val="R = A x B"/>
-    </comp>
-    <comp lib="0" loc="(90,350)" name="Pin">
-      <a name="tristate" val="false"/>
-      <a name="pull" val="down"/>
-      <a name="label" val="B"/>
-      <a name="labelloc" val="south"/>
-    </comp>
-    <comp lib="0" loc="(230,370)" name="Tunnel">
+    <comp lib="0" loc="(120,520)" name="Tunnel">
       <a name="label" val="A"/>
     </comp>
     <comp lib="0" loc="(160,350)" name="Tunnel">
       <a name="facing" val="west"/>
       <a name="label" val="B"/>
     </comp>
-    <comp lib="0" loc="(330,380)" name="Probe">
-      <a name="facing" val="west"/>
+    <comp lib="0" loc="(230,390)" name="Tunnel">
+      <a name="label" val="B"/>
     </comp>
-    <comp lib="7" loc="(127,450)" name="Text">
-      <a name="text" val="Pull Up Network"/>
+    <comp lib="0" loc="(110,680)" name="Tunnel">
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(90,350)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="pull" val="down"/>
+      <a name="label" val="B"/>
+      <a name="labelloc" val="south"/>
     </comp>
   </circuit>
   <circuit name="NAND">
@@ -257,7 +257,6 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
     <wire from="(200,90)" to="(240,90)"/>
     <wire from="(200,110)" to="(240,110)"/>
     <wire from="(280,100)" to="(310,100)"/>
-    <wire from="(190,380)" to="(320,380)"/>
     <wire from="(80,440)" to="(300,440)"/>
     <wire from="(300,440)" to="(300,590)"/>
     <wire from="(80,440)" to="(80,590)"/>
@@ -282,26 +281,18 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
     <wire from="(180,300)" to="(210,300)"/>
     <wire from="(180,260)" to="(210,260)"/>
     <wire from="(80,590)" to="(300,590)"/>
-    <comp lib="0" loc="(250,40)" name="Tunnel">
-      <a name="label" val="X"/>
-    </comp>
-    <comp lib="0" loc="(70,70)" name="Pin">
-      <a name="tristate" val="false"/>
-      <a name="label" val="B"/>
-      <a name="labelloc" val="south"/>
-    </comp>
-    <comp lib="0" loc="(320,380)" name="Tunnel">
-      <a name="facing" val="west"/>
-      <a name="label" val="R"/>
-    </comp>
-    <comp lib="0" loc="(100,280)" name="Tunnel">
-      <a name="label" val="A"/>
-    </comp>
+    <wire from="(250,110)" to="(280,110)"/>
+    <wire from="(190,380)" to="(350,380)"/>
+    <comp lib="0" loc="(180,230)" name="Power"/>
     <comp lib="7" loc="(127,200)" name="Text">
       <a name="text" val="Pull Up Network"/>
     </comp>
-    <comp lib="0" loc="(120,530)" name="Tunnel">
-      <a name="label" val="B"/>
+    <comp lib="0" loc="(310,100)" name="Probe">
+      <a name="facing" val="west"/>
+    </comp>
+    <comp lib="0" loc="(140,30)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="A"/>
     </comp>
     <comp lib="0" loc="(70,30)" name="Pin">
       <a name="tristate" val="false"/>
@@ -309,16 +300,11 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
       <a name="label" val="A"/>
       <a name="labelloc" val="south"/>
     </comp>
-    <comp lib="7" loc="(207,536)" name="Text">
-      <a name="text" val="x"/>
-      <a name="font" val="Dialog plain 20"/>
-    </comp>
-    <comp lib="0" loc="(310,100)" name="Probe">
+    <comp lib="0" loc="(260,280)" name="Tunnel">
       <a name="facing" val="west"/>
+      <a name="label" val="B"/>
     </comp>
-    <comp lib="0" loc="(150,300)" name="Transistor">
-      <a name="facing" val="south"/>
-    </comp>
+    <comp lib="1" loc="(280,100)" name="NAND Gate"/>
     <comp lib="0" loc="(300,40)" name="Pin">
       <a name="facing" val="west"/>
       <a name="output" val="true"/>
@@ -326,41 +312,56 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
       <a name="label" val="X"/>
       <a name="labelloc" val="south"/>
     </comp>
-    <comp lib="0" loc="(190,570)" name="Ground"/>
-    <comp lib="0" loc="(260,280)" name="Tunnel">
-      <a name="facing" val="west"/>
-      <a name="label" val="B"/>
+    <comp lib="7" loc="(207,536)" name="Text">
+      <a name="text" val="x"/>
+      <a name="font" val="Dialog plain 20"/>
     </comp>
-    <comp lib="0" loc="(210,300)" name="Transistor">
-      <a name="facing" val="south"/>
-      <a name="gate" val="br"/>
+    <comp lib="0" loc="(120,470)" name="Tunnel">
+      <a name="label" val="A"/>
     </comp>
-    <comp lib="1" loc="(280,100)" name="NAND Gate"/>
-    <comp lib="0" loc="(200,90)" name="Tunnel">
+    <comp lib="0" loc="(100,280)" name="Tunnel">
       <a name="label" val="A"/>
     </comp>
     <comp lib="0" loc="(190,510)" name="Transistor">
       <a name="type" val="n"/>
       <a name="facing" val="north"/>
     </comp>
-    <comp lib="0" loc="(180,230)" name="Power"/>
+    <comp lib="0" loc="(150,300)" name="Transistor">
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="0" loc="(190,570)" name="Ground"/>
+    <comp lib="0" loc="(350,380)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="X"/>
+    </comp>
+    <comp lib="0" loc="(70,70)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="label" val="B"/>
+      <a name="labelloc" val="south"/>
+    </comp>
     <comp lib="0" loc="(190,450)" name="Transistor">
       <a name="type" val="n"/>
       <a name="facing" val="north"/>
     </comp>
-    <comp lib="0" loc="(120,470)" name="Tunnel">
-      <a name="label" val="A"/>
+    <comp lib="0" loc="(120,530)" name="Tunnel">
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(250,40)" name="Tunnel">
+      <a name="label" val="X"/>
+    </comp>
+    <comp lib="0" loc="(210,300)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="gate" val="br"/>
+    </comp>
+    <comp lib="0" loc="(200,110)" name="Tunnel">
+      <a name="label" val="B"/>
     </comp>
     <comp lib="0" loc="(140,70)" name="Tunnel">
       <a name="facing" val="west"/>
       <a name="label" val="B"/>
     </comp>
-    <comp lib="0" loc="(140,30)" name="Tunnel">
-      <a name="facing" val="west"/>
+    <comp lib="0" loc="(200,90)" name="Tunnel">
       <a name="label" val="A"/>
-    </comp>
-    <comp lib="0" loc="(200,110)" name="Tunnel">
-      <a name="label" val="B"/>
     </comp>
   </circuit>
   <circuit name="NOR">
@@ -397,7 +398,6 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
     <wire from="(80,650)" to="(80,830)"/>
     <wire from="(80,600)" to="(300,600)"/>
     <wire from="(200,620)" to="(200,680)"/>
-    <wire from="(200,620)" to="(320,620)"/>
     <wire from="(150,680)" to="(200,680)"/>
     <wire from="(200,680)" to="(220,680)"/>
     <wire from="(240,700)" to="(270,700)"/>
@@ -412,23 +412,37 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
     <wire from="(160,570)" to="(160,590)"/>
     <wire from="(160,590)" to="(200,590)"/>
     <wire from="(200,590)" to="(200,620)"/>
-    <comp lib="0" loc="(230,390)" name="Tunnel">
+    <wire from="(200,620)" to="(350,620)"/>
+    <comp lib="0" loc="(150,680)" name="Transistor">
+      <a name="type" val="n"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(110,550)" name="Tunnel">
       <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(160,570)" name="Transistor">
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="0" loc="(270,700)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(90,310)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="pull" val="down"/>
+      <a name="label" val="A"/>
+      <a name="labelloc" val="south"/>
     </comp>
     <comp lib="0" loc="(220,680)" name="Transistor">
       <a name="type" val="n"/>
       <a name="facing" val="north"/>
       <a name="gate" val="br"/>
     </comp>
-    <comp lib="0" loc="(140,310)" name="Tunnel">
-      <a name="facing" val="west"/>
+    <comp lib="0" loc="(110,700)" name="Tunnel">
       <a name="label" val="A"/>
     </comp>
-    <comp lib="0" loc="(90,350)" name="Pin">
-      <a name="tristate" val="false"/>
-      <a name="pull" val="down"/>
-      <a name="label" val="B"/>
-      <a name="labelloc" val="south"/>
+    <comp lib="0" loc="(110,510)" name="Tunnel">
+      <a name="label" val="A"/>
     </comp>
     <comp lib="0" loc="(320,330)" name="Pin">
       <a name="facing" val="west"/>
@@ -437,55 +451,42 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
       <a name="label" val="X"/>
       <a name="labelloc" val="south"/>
     </comp>
-    <comp lib="0" loc="(160,530)" name="Transistor">
-      <a name="facing" val="south"/>
-    </comp>
-    <comp lib="0" loc="(90,310)" name="Pin">
-      <a name="tristate" val="false"/>
-      <a name="pull" val="down"/>
-      <a name="label" val="A"/>
-      <a name="labelloc" val="south"/>
-    </comp>
-    <comp lib="0" loc="(160,570)" name="Transistor">
-      <a name="facing" val="south"/>
-    </comp>
-    <comp lib="0" loc="(230,370)" name="Tunnel">
-      <a name="label" val="A"/>
-    </comp>
-    <comp lib="1" loc="(290,380)" name="NOR Gate"/>
-    <comp lib="0" loc="(230,800)" name="Ground"/>
-    <comp lib="0" loc="(110,510)" name="Tunnel">
-      <a name="label" val="A"/>
-    </comp>
-    <comp lib="0" loc="(150,680)" name="Transistor">
-      <a name="type" val="n"/>
-      <a name="facing" val="north"/>
-    </comp>
     <comp lib="0" loc="(140,350)" name="Tunnel">
       <a name="facing" val="west"/>
       <a name="label" val="B"/>
     </comp>
-    <comp lib="0" loc="(270,700)" name="Tunnel">
+    <comp lib="0" loc="(330,380)" name="Probe">
       <a name="facing" val="west"/>
-      <a name="label" val="B"/>
     </comp>
-    <comp lib="0" loc="(110,700)" name="Tunnel">
+    <comp lib="0" loc="(90,350)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="pull" val="down"/>
+      <a name="label" val="B"/>
+      <a name="labelloc" val="south"/>
+    </comp>
+    <comp lib="0" loc="(160,530)" name="Transistor">
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="1" loc="(290,380)" name="NOR Gate"/>
+    <comp lib="0" loc="(230,800)" name="Ground"/>
+    <comp lib="0" loc="(140,310)" name="Tunnel">
+      <a name="facing" val="west"/>
       <a name="label" val="A"/>
     </comp>
-    <comp lib="0" loc="(320,620)" name="Tunnel">
+    <comp lib="0" loc="(230,370)" name="Tunnel">
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(350,620)" name="Tunnel">
       <a name="facing" val="west"/>
-      <a name="label" val="R"/>
+      <a name="label" val="X"/>
+    </comp>
+    <comp lib="0" loc="(230,390)" name="Tunnel">
+      <a name="label" val="B"/>
     </comp>
     <comp lib="0" loc="(270,330)" name="Tunnel">
       <a name="label" val="X"/>
     </comp>
-    <comp lib="0" loc="(330,380)" name="Probe">
-      <a name="facing" val="west"/>
-    </comp>
     <comp lib="0" loc="(190,470)" name="Power"/>
-    <comp lib="0" loc="(110,550)" name="Tunnel">
-      <a name="label" val="B"/>
-    </comp>
   </circuit>
   <circuit name="NOT">
     <a name="circuit" val="NOT"/>
@@ -526,43 +527,9 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
     <wire from="(150,260)" to="(160,260)"/>
     <wire from="(90,400)" to="(90,580)"/>
     <wire from="(200,380)" to="(210,380)"/>
-    <wire from="(200,370)" to="(330,370)"/>
     <wire from="(210,470)" to="(210,530)"/>
-    <comp lib="0" loc="(300,90)" name="Probe">
-      <a name="facing" val="west"/>
-    </comp>
-    <comp lib="0" loc="(200,90)" name="Tunnel">
-      <a name="label" val="A"/>
-    </comp>
-    <comp lib="0" loc="(140,450)" name="Tunnel">
-      <a name="label" val="A"/>
-    </comp>
-    <comp lib="0" loc="(210,430)" name="Transistor">
-      <a name="type" val="n"/>
-      <a name="facing" val="north"/>
-    </comp>
-    <comp lib="0" loc="(70,30)" name="Pin">
-      <a name="tristate" val="false"/>
-      <a name="pull" val="down"/>
-      <a name="label" val="A"/>
-      <a name="labelloc" val="south"/>
-    </comp>
-    <comp lib="0" loc="(330,370)" name="Tunnel">
-      <a name="facing" val="west"/>
-      <a name="label" val="R"/>
-    </comp>
-    <comp lib="0" loc="(240,550)" name="Ground"/>
-    <comp lib="0" loc="(200,220)" name="Power"/>
-    <comp lib="0" loc="(140,30)" name="Tunnel">
-      <a name="facing" val="west"/>
-      <a name="label" val="A"/>
-    </comp>
-    <comp lib="0" loc="(250,40)" name="Tunnel">
-      <a name="label" val="X"/>
-    </comp>
-    <comp lib="0" loc="(170,280)" name="Transistor">
-      <a name="facing" val="south"/>
-    </comp>
+    <wire from="(200,370)" to="(360,370)"/>
+    <comp lib="1" loc="(260,90)" name="NOT Gate"/>
     <comp lib="0" loc="(300,40)" name="Pin">
       <a name="facing" val="west"/>
       <a name="output" val="true"/>
@@ -570,10 +537,44 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
       <a name="label" val="X"/>
       <a name="labelloc" val="south"/>
     </comp>
+    <comp lib="0" loc="(210,430)" name="Transistor">
+      <a name="type" val="n"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(200,220)" name="Power"/>
+    <comp lib="0" loc="(70,30)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="pull" val="down"/>
+      <a name="label" val="A"/>
+      <a name="labelloc" val="south"/>
+    </comp>
+    <comp lib="0" loc="(250,40)" name="Tunnel">
+      <a name="label" val="X"/>
+    </comp>
     <comp lib="0" loc="(120,260)" name="Tunnel">
       <a name="label" val="A"/>
     </comp>
-    <comp lib="1" loc="(260,90)" name="NOT Gate"/>
+    <comp lib="0" loc="(140,450)" name="Tunnel">
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(240,550)" name="Ground"/>
+    <comp lib="0" loc="(200,90)" name="Tunnel">
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(140,30)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(300,90)" name="Probe">
+      <a name="facing" val="west"/>
+    </comp>
+    <comp lib="0" loc="(170,280)" name="Transistor">
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="0" loc="(360,370)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="X"/>
+    </comp>
   </circuit>
   <circuit name="OR">
     <a name="circuit" val="OR"/>
@@ -599,7 +600,6 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
     <wire from="(310,200)" to="(310,350)"/>
     <wire from="(200,220)" to="(200,240)"/>
     <wire from="(90,200)" to="(90,350)"/>
-    <wire from="(200,370)" to="(330,370)"/>
     <wire from="(90,350)" to="(310,350)"/>
     <wire from="(200,280)" to="(220,280)"/>
     <wire from="(240,260)" to="(280,260)"/>
@@ -622,41 +622,36 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
     <wire from="(210,380)" to="(210,430)"/>
     <wire from="(200,380)" to="(210,380)"/>
     <wire from="(200,370)" to="(200,380)"/>
-    <comp lib="0" loc="(240,550)" name="Ground"/>
-    <comp lib="0" loc="(70,70)" name="Pin">
-      <a name="tristate" val="false"/>
-      <a name="label" val="B"/>
-      <a name="labelloc" val="south"/>
+    <wire from="(200,370)" to="(360,370)"/>
+    <comp lib="0" loc="(200,220)" name="Power"/>
+    <comp lib="0" loc="(250,40)" name="Tunnel">
+      <a name="label" val="X"/>
     </comp>
-    <comp lib="0" loc="(140,30)" name="Tunnel">
+    <comp lib="1" loc="(270,90)" name="OR Gate"/>
+    <comp lib="0" loc="(360,370)" name="Tunnel">
       <a name="facing" val="west"/>
-      <a name="label" val="A"/>
+      <a name="label" val="X"/>
     </comp>
-    <comp lib="0" loc="(220,280)" name="Transistor">
-      <a name="type" val="n"/>
-      <a name="facing" val="south"/>
-      <a name="gate" val="br"/>
+    <comp lib="0" loc="(210,430)" name="Transistor">
+      <a name="facing" val="north"/>
     </comp>
-    <comp lib="0" loc="(120,260)" name="Tunnel">
-      <a name="label" val="A"/>
-    </comp>
-    <comp lib="0" loc="(280,260)" name="Tunnel">
+    <comp lib="0" loc="(310,90)" name="Probe">
       <a name="facing" val="west"/>
-      <a name="label" val="B"/>
+    </comp>
+    <comp lib="7" loc="(242,141)" name="Text">
+      <a name="text" val="X = A + B"/>
+    </comp>
+    <comp lib="0" loc="(140,450)" name="Tunnel">
+      <a name="label" val="A"/>
     </comp>
     <comp lib="0" loc="(140,70)" name="Tunnel">
       <a name="facing" val="west"/>
       <a name="label" val="B"/>
     </comp>
-    <comp lib="0" loc="(140,450)" name="Tunnel">
-      <a name="label" val="A"/>
-    </comp>
-    <comp lib="7" loc="(232,488)" name="Text">
-      <a name="text" val="+"/>
-      <a name="font" val="Dialog plain 12"/>
-    </comp>
-    <comp lib="0" loc="(140,510)" name="Tunnel">
-      <a name="label" val="B"/>
+    <comp lib="0" loc="(220,280)" name="Transistor">
+      <a name="type" val="n"/>
+      <a name="facing" val="south"/>
+      <a name="gate" val="br"/>
     </comp>
     <comp lib="0" loc="(300,40)" name="Pin">
       <a name="facing" val="west"/>
@@ -665,8 +660,14 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
       <a name="label" val="X"/>
       <a name="labelloc" val="south"/>
     </comp>
-    <comp lib="7" loc="(242,141)" name="Text">
-      <a name="text" val="X = A + B"/>
+    <comp lib="0" loc="(140,510)" name="Tunnel">
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(240,550)" name="Ground"/>
+    <comp lib="0" loc="(70,70)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="label" val="B"/>
+      <a name="labelloc" val="south"/>
     </comp>
     <comp lib="0" loc="(70,30)" name="Pin">
       <a name="tristate" val="false"/>
@@ -674,37 +675,37 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
       <a name="label" val="A"/>
       <a name="labelloc" val="south"/>
     </comp>
-    <comp lib="0" loc="(170,280)" name="Transistor">
-      <a name="type" val="n"/>
-      <a name="facing" val="south"/>
-    </comp>
-    <comp lib="1" loc="(270,90)" name="OR Gate"/>
-    <comp lib="0" loc="(250,40)" name="Tunnel">
-      <a name="label" val="X"/>
-    </comp>
     <comp lib="0" loc="(210,490)" name="Transistor">
       <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(140,30)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="A"/>
     </comp>
     <comp lib="0" loc="(200,80)" name="Tunnel">
       <a name="label" val="A"/>
     </comp>
-    <comp lib="0" loc="(200,220)" name="Power"/>
+    <comp lib="0" loc="(280,260)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="7" loc="(232,488)" name="Text">
+      <a name="text" val="+"/>
+      <a name="font" val="Dialog plain 12"/>
+    </comp>
+    <comp lib="0" loc="(170,280)" name="Transistor">
+      <a name="type" val="n"/>
+      <a name="facing" val="south"/>
+    </comp>
     <comp lib="7" loc="(195,264)" name="Text">
       <a name="text" val="+"/>
       <a name="font" val="Dialog plain 12"/>
     </comp>
-    <comp lib="0" loc="(310,90)" name="Probe">
-      <a name="facing" val="west"/>
-    </comp>
-    <comp lib="0" loc="(210,430)" name="Transistor">
-      <a name="facing" val="north"/>
+    <comp lib="0" loc="(120,260)" name="Tunnel">
+      <a name="label" val="A"/>
     </comp>
     <comp lib="0" loc="(200,100)" name="Tunnel">
       <a name="label" val="B"/>
-    </comp>
-    <comp lib="0" loc="(330,370)" name="Tunnel">
-      <a name="facing" val="west"/>
-      <a name="label" val="R"/>
     </comp>
   </circuit>
   <circuit name="RS">
@@ -735,15 +736,14 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
     <wire from="(230,100)" to="(240,100)"/>
     <wire from="(140,90)" to="(170,90)"/>
     <wire from="(150,110)" to="(170,110)"/>
-    <comp lib="0" loc="(270,100)" name="Pin">
-      <a name="facing" val="west"/>
-      <a name="output" val="true"/>
-      <a name="label" val="Qx"/>
-      <a name="labelloc" val="south"/>
-    </comp>
     <comp loc="(190,180)" name="NOR"/>
     <comp lib="0" loc="(60,140)" name="Clock"/>
-    <comp loc="(110,190)" name="AND"/>
+    <comp lib="0" loc="(270,160)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="Qx'"/>
+      <a name="labelloc" val="south"/>
+    </comp>
     <comp loc="(190,100)" name="NOR"/>
     <comp loc="(110,90)" name="AND"/>
     <comp lib="0" loc="(60,80)" name="Pin">
@@ -751,10 +751,11 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
       <a name="label" val="R"/>
       <a name="labelloc" val="south"/>
     </comp>
-    <comp lib="0" loc="(270,160)" name="Pin">
+    <comp loc="(110,190)" name="AND"/>
+    <comp lib="0" loc="(270,100)" name="Pin">
       <a name="facing" val="west"/>
       <a name="output" val="true"/>
-      <a name="label" val="Qx'"/>
+      <a name="label" val="Qx"/>
       <a name="labelloc" val="south"/>
     </comp>
     <comp lib="0" loc="(60,200)" name="Pin">
@@ -786,33 +787,28 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
     <wire from="(70,70)" to="(140,70)"/>
     <wire from="(200,90)" to="(230,90)"/>
     <wire from="(200,110)" to="(230,110)"/>
-    <comp lib="0" loc="(140,30)" name="Tunnel">
-      <a name="facing" val="west"/>
-      <a name="label" val="A"/>
-    </comp>
-    <comp lib="0" loc="(310,100)" name="Probe">
-      <a name="facing" val="west"/>
-    </comp>
-    <comp lib="0" loc="(250,40)" name="Tunnel">
-      <a name="label" val="X"/>
-    </comp>
     <comp lib="0" loc="(200,110)" name="Tunnel">
-      <a name="label" val="B"/>
-    </comp>
-    <comp lib="0" loc="(70,30)" name="Pin">
-      <a name="tristate" val="false"/>
-      <a name="pull" val="down"/>
-      <a name="label" val="A"/>
-      <a name="labelloc" val="south"/>
-    </comp>
-    <comp lib="0" loc="(140,70)" name="Tunnel">
-      <a name="facing" val="west"/>
       <a name="label" val="B"/>
     </comp>
     <comp lib="0" loc="(70,70)" name="Pin">
       <a name="tristate" val="false"/>
       <a name="label" val="B"/>
       <a name="labelloc" val="south"/>
+    </comp>
+    <comp lib="0" loc="(200,90)" name="Tunnel">
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(250,40)" name="Tunnel">
+      <a name="label" val="X"/>
+    </comp>
+    <comp lib="1" loc="(280,100)" name="XNOR Gate"/>
+    <comp lib="0" loc="(140,70)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(140,30)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="A"/>
     </comp>
     <comp lib="0" loc="(300,40)" name="Pin">
       <a name="facing" val="west"/>
@@ -821,9 +817,14 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
       <a name="label" val="X"/>
       <a name="labelloc" val="south"/>
     </comp>
-    <comp lib="1" loc="(280,100)" name="XNOR Gate"/>
-    <comp lib="0" loc="(200,90)" name="Tunnel">
+    <comp lib="0" loc="(70,30)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="pull" val="down"/>
       <a name="label" val="A"/>
+      <a name="labelloc" val="south"/>
+    </comp>
+    <comp lib="0" loc="(310,100)" name="Probe">
+      <a name="facing" val="west"/>
     </comp>
     <comp lib="7" loc="(241,141)" name="Text">
       <a name="text" val="X = AB + A'B'"/>
@@ -873,7 +874,6 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
     <wire from="(170,200)" to="(210,200)"/>
     <wire from="(90,260)" to="(120,260)"/>
     <wire from="(220,260)" to="(230,260)"/>
-    <wire from="(180,330)" to="(300,330)"/>
     <wire from="(180,330)" to="(180,390)"/>
     <wire from="(150,390)" to="(180,390)"/>
     <wire from="(180,390)" to="(220,390)"/>
@@ -884,85 +884,13 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
     <wire from="(230,220)" to="(250,220)"/>
     <wire from="(240,450)" to="(260,450)"/>
     <wire from="(240,410)" to="(260,410)"/>
-    <comp lib="0" loc="(140,30)" name="Tunnel">
-      <a name="facing" val="west"/>
-      <a name="label" val="A"/>
-    </comp>
-    <comp lib="0" loc="(250,40)" name="Tunnel">
-      <a name="label" val="X"/>
-    </comp>
-    <comp lib="0" loc="(90,220)" name="Tunnel">
-      <a name="label" val="A"/>
-    </comp>
-    <comp lib="0" loc="(250,220)" name="Tunnel">
-      <a name="facing" val="west"/>
-      <a name="label" val="B"/>
-    </comp>
-    <comp lib="0" loc="(300,330)" name="Tunnel">
-      <a name="facing" val="west"/>
-      <a name="label" val="R"/>
-    </comp>
-    <comp lib="0" loc="(90,260)" name="Tunnel">
-      <a name="label" val="B"/>
-    </comp>
-    <comp lib="0" loc="(70,70)" name="Pin">
-      <a name="tristate" val="false"/>
-      <a name="label" val="B"/>
-      <a name="labelloc" val="south"/>
-    </comp>
+    <wire from="(180,330)" to="(330,330)"/>
     <comp lib="0" loc="(100,410)" name="Tunnel">
       <a name="label" val="A"/>
     </comp>
-    <comp lib="7" loc="(233,598)" name="Text">
-      <a name="text" val="Pull Down Network"/>
-    </comp>
-    <comp lib="0" loc="(220,430)" name="Transistor">
-      <a name="facing" val="north"/>
-      <a name="gate" val="br"/>
-    </comp>
-    <comp lib="0" loc="(210,280)" name="Transistor">
-      <a name="type" val="n"/>
-      <a name="facing" val="south"/>
-      <a name="gate" val="br"/>
-    </comp>
-    <comp lib="0" loc="(200,110)" name="Tunnel">
-      <a name="label" val="B"/>
-    </comp>
-    <comp lib="0" loc="(220,390)" name="Transistor">
-      <a name="facing" val="north"/>
-      <a name="gate" val="br"/>
-    </comp>
-    <comp lib="0" loc="(100,450)" name="Tunnel">
-      <a name="label" val="B"/>
-    </comp>
-    <comp lib="0" loc="(200,90)" name="Tunnel">
-      <a name="label" val="A"/>
-    </comp>
-    <comp lib="0" loc="(140,280)" name="Transistor">
-      <a name="type" val="n"/>
-      <a name="facing" val="south"/>
-    </comp>
-    <comp lib="1" loc="(280,100)" name="XOR Gate"/>
-    <comp lib="0" loc="(140,70)" name="Tunnel">
-      <a name="facing" val="west"/>
-      <a name="label" val="B"/>
-    </comp>
-    <comp lib="7" loc="(240,139)" name="Text">
-      <a name="text" val="X = A'B + AB'"/>
-    </comp>
-    <comp lib="0" loc="(140,240)" name="Transistor">
-      <a name="facing" val="south"/>
-    </comp>
-    <comp lib="0" loc="(150,390)" name="Transistor">
+    <comp lib="0" loc="(150,430)" name="Transistor">
       <a name="type" val="n"/>
       <a name="facing" val="north"/>
-    </comp>
-    <comp lib="0" loc="(260,410)" name="Tunnel">
-      <a name="facing" val="west"/>
-      <a name="label" val="B"/>
-    </comp>
-    <comp lib="0" loc="(310,100)" name="Probe">
-      <a name="facing" val="west"/>
     </comp>
     <comp lib="0" loc="(300,40)" name="Pin">
       <a name="facing" val="west"/>
@@ -971,30 +899,103 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
       <a name="label" val="X"/>
       <a name="labelloc" val="south"/>
     </comp>
+    <comp lib="0" loc="(210,280)" name="Transistor">
+      <a name="type" val="n"/>
+      <a name="facing" val="south"/>
+      <a name="gate" val="br"/>
+    </comp>
+    <comp lib="0" loc="(310,100)" name="Probe">
+      <a name="facing" val="west"/>
+    </comp>
+    <comp lib="1" loc="(280,100)" name="XOR Gate"/>
+    <comp lib="0" loc="(150,390)" name="Transistor">
+      <a name="type" val="n"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(90,260)" name="Tunnel">
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="7" loc="(233,598)" name="Text">
+      <a name="text" val="Pull Down Network"/>
+    </comp>
+    <comp lib="0" loc="(250,220)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(250,40)" name="Tunnel">
+      <a name="label" val="X"/>
+    </comp>
+    <comp lib="0" loc="(140,70)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(260,410)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(210,510)" name="Ground"/>
+    <comp lib="0" loc="(220,390)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="gate" val="br"/>
+    </comp>
+    <comp lib="7" loc="(240,139)" name="Text">
+      <a name="text" val="X = A'B + AB'"/>
+    </comp>
+    <comp lib="0" loc="(100,450)" name="Tunnel">
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(220,430)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="gate" val="br"/>
+    </comp>
+    <comp lib="0" loc="(140,280)" name="Transistor">
+      <a name="type" val="n"/>
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="0" loc="(210,240)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="gate" val="br"/>
+    </comp>
+    <comp lib="0" loc="(70,70)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="label" val="B"/>
+      <a name="labelloc" val="south"/>
+    </comp>
+    <comp lib="0" loc="(250,260)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(200,110)" name="Tunnel">
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(140,30)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(170,180)" name="Power"/>
+    <comp lib="0" loc="(330,330)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="X"/>
+    </comp>
+    <comp lib="0" loc="(260,450)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(200,90)" name="Tunnel">
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(140,240)" name="Transistor">
+      <a name="facing" val="south"/>
+    </comp>
     <comp lib="0" loc="(70,30)" name="Pin">
       <a name="tristate" val="false"/>
       <a name="pull" val="down"/>
       <a name="label" val="A"/>
       <a name="labelloc" val="south"/>
     </comp>
-    <comp lib="0" loc="(150,430)" name="Transistor">
-      <a name="type" val="n"/>
-      <a name="facing" val="north"/>
-    </comp>
-    <comp lib="0" loc="(260,450)" name="Tunnel">
-      <a name="facing" val="west"/>
+    <comp lib="0" loc="(90,220)" name="Tunnel">
       <a name="label" val="A"/>
     </comp>
-    <comp lib="0" loc="(210,510)" name="Ground"/>
-    <comp lib="0" loc="(210,240)" name="Transistor">
-      <a name="facing" val="south"/>
-      <a name="gate" val="br"/>
-    </comp>
-    <comp lib="0" loc="(250,260)" name="Tunnel">
-      <a name="facing" val="west"/>
-      <a name="label" val="A"/>
-    </comp>
-    <comp lib="0" loc="(170,180)" name="Power"/>
   </circuit>
   <circuit name="Full Adder">
     <a name="circuit" val="Full Adder"/>
@@ -1007,23 +1008,19 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
     <wire from="(100,100)" to="(170,100)"/>
     <wire from="(100,140)" to="(170,140)"/>
     <wire from="(310,110)" to="(360,110)"/>
+    <comp lib="0" loc="(310,60)" name="Tunnel">
+      <a name="label" val="S"/>
+    </comp>
+    <comp lib="0" loc="(170,100)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="B"/>
+    </comp>
     <comp lib="0" loc="(360,110)" name="Pin">
       <a name="facing" val="west"/>
       <a name="output" val="true"/>
       <a name="tristate" val="false"/>
       <a name="label" val="Carry"/>
       <a name="labelloc" val="south"/>
-    </comp>
-    <comp lib="0" loc="(310,60)" name="Tunnel">
-      <a name="label" val="S"/>
-    </comp>
-    <comp lib="0" loc="(170,140)" name="Tunnel">
-      <a name="facing" val="west"/>
-      <a name="label" val="C"/>
-    </comp>
-    <comp lib="0" loc="(170,60)" name="Tunnel">
-      <a name="facing" val="west"/>
-      <a name="label" val="A"/>
     </comp>
     <comp lib="0" loc="(310,110)" name="Tunnel">
       <a name="label" val="Carry"/>
@@ -1032,6 +1029,12 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
       <a name="tristate" val="false"/>
       <a name="pull" val="down"/>
       <a name="label" val="C"/>
+      <a name="labelloc" val="south"/>
+    </comp>
+    <comp lib="0" loc="(100,100)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="pull" val="down"/>
+      <a name="label" val="B"/>
       <a name="labelloc" val="south"/>
     </comp>
     <comp lib="0" loc="(360,60)" name="Pin">
@@ -1047,15 +1050,13 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
       <a name="label" val="A"/>
       <a name="labelloc" val="south"/>
     </comp>
-    <comp lib="0" loc="(100,100)" name="Pin">
-      <a name="tristate" val="false"/>
-      <a name="pull" val="down"/>
-      <a name="label" val="B"/>
-      <a name="labelloc" val="south"/>
-    </comp>
-    <comp lib="0" loc="(170,100)" name="Tunnel">
+    <comp lib="0" loc="(170,60)" name="Tunnel">
       <a name="facing" val="west"/>
-      <a name="label" val="B"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(170,140)" name="Tunnel">
+      <a name="facing" val="west"/>
+      <a name="label" val="C"/>
     </comp>
   </circuit>
 </project>
