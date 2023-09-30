@@ -317,7 +317,7 @@ int trueFiveEighths(int x){
 
    long long mult = ((long long)x << 2) + x; 
    
-   long isOverflow = ((mult >> 2)) != x; // comprobar si hay overflow
+   long isOverflow = ((mult >> 2)) & x; // comprobar si hay overflow
 
    long long div = mult >> 3; 
 
