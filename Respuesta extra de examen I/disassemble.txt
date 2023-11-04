@@ -1,0 +1,37 @@
+   0x0000118d <+0>:	53	               push   %ebx
+   0x0000118e <+1>:	83 ec 08	         sub    $0x8,%esp
+   0x00001191 <+4>:	8b 5c 24 10	      mov    0x10(%esp),%ebx
+   0x00001195 <+8>:	8b 44 24 14	      mov    0x14(%esp),%eax
+   0x00001199 <+12>:	39 c3	            cmp    %eax,%ebx
+   0x0000119b <+14>:	75 07	            jne    0x11a4 <productoria+23>
+   0x0000119d <+16>:	89 d8	            mov    %ebx,%eax
+   0x0000119f <+18>:	83 c4 08	         add    $0x8,%esp
+   0x000011a2 <+21>:	5b	               pop    %ebx
+   0x000011a3 <+22>:	c3	               ret    
+   0x000011a4 <+23>:	83 ec 08	         sub    $0x8,%esp
+   0x000011a7 <+26>:	50	               push   %eax
+   0x000011a8 <+27>:	8d 43 01	         lea    0x1(%ebx),%eax
+   0x000011ab <+30>:	50	               push   %eax
+   0x000011ac <+31>:	e8 dc ff ff ff	   call   0x118d <productoria>
+   0x000011b1 <+36>:	83 c4 10	         add    $0x10,%esp
+   0x000011b4 <+39>:	0f af d8	         imul   %eax,%ebx
+   0x000011b7 <+42>:	eb e4	            jmp    0x119d <productoria+16>
+
+
+
+direccio inicial del stack pointer 
+0xffffcfe8 primer push de argumento 1er
+0xffffcfe4 segundo push de argumento 2do   f  
+0xffffcfe0 hace push del primer argumento 4 
+0xffffcfd8   push ebx 
+0xffffcfd0 instruccion del sub en la pila pero solo esta apuntando a basura hasta que llega a la linea 11
+0xffffcfc8   sub 08 
+0xffffcfc4    hace una lea y resta 4 -> misma f del argumento que que se pasaba como segundo push del argumento 
+0xffffcfc0 hace el push del eax y aca hay un  5 que es como el argumento del segundo llamado 
+0xffffcfbc sube el stack pointer pero no se porque pasa a un mas 
+0xffffcfb8 hace el push del ebx en est meomnto hay un 4 en el stack pointer y en la linea 2 
+0xffffcfb0 hace el sub linea 3 de 08 -> aca hay basura 
+0xffffcfa8 sub 08 el lugar en el stack ponter esta vacio 
+0xffffcfa4 esta el segunfo agumento o sea aca hay una f 
+
+
