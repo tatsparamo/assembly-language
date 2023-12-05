@@ -1,0 +1,1202 @@
+
+BinTree.out:     file format elf64-x86-64
+
+
+Disassembly of section .init:
+
+0000000000001000 <_init>:
+    1000:	f3 0f 1e fa          	endbr64 
+    1004:	48 83 ec 08          	sub    $0x8,%rsp
+    1008:	48 8b 05 d9 2f 00 00 	mov    0x2fd9(%rip),%rax        # 3fe8 <__gmon_start__@Base>
+    100f:	48 85 c0             	test   %rax,%rax
+    1012:	74 02                	je     1016 <_init+0x16>
+    1014:	ff d0                	call   *%rax
+    1016:	48 83 c4 08          	add    $0x8,%rsp
+    101a:	c3                   	ret    
+
+Disassembly of section .plt:
+
+0000000000001020 <printf@plt-0x10>:
+    1020:	ff 35 5a 2f 00 00    	push   0x2f5a(%rip)        # 3f80 <_GLOBAL_OFFSET_TABLE_+0x8>
+    1026:	ff 25 5c 2f 00 00    	jmp    *0x2f5c(%rip)        # 3f88 <_GLOBAL_OFFSET_TABLE_+0x10>
+    102c:	0f 1f 40 00          	nopl   0x0(%rax)
+
+0000000000001030 <printf@plt>:
+    1030:	ff 25 5a 2f 00 00    	jmp    *0x2f5a(%rip)        # 3f90 <printf@GLIBC_2.2.5>
+    1036:	68 00 00 00 00       	push   $0x0
+    103b:	e9 e0 ff ff ff       	jmp    1020 <_init+0x20>
+
+0000000000001040 <sqrt@plt>:
+    1040:	ff 25 52 2f 00 00    	jmp    *0x2f52(%rip)        # 3f98 <sqrt@GLIBC_2.2.5>
+    1046:	68 01 00 00 00       	push   $0x1
+    104b:	e9 d0 ff ff ff       	jmp    1020 <_init+0x20>
+
+0000000000001050 <__cxa_atexit@plt>:
+    1050:	ff 25 4a 2f 00 00    	jmp    *0x2f4a(%rip)        # 3fa0 <__cxa_atexit@GLIBC_2.2.5>
+    1056:	68 02 00 00 00       	push   $0x2
+    105b:	e9 c0 ff ff ff       	jmp    1020 <_init+0x20>
+
+0000000000001060 <_Znwm@plt>:
+    1060:	ff 25 42 2f 00 00    	jmp    *0x2f42(%rip)        # 3fa8 <_Znwm@GLIBCXX_3.4>
+    1066:	68 03 00 00 00       	push   $0x3
+    106b:	e9 b0 ff ff ff       	jmp    1020 <_init+0x20>
+
+0000000000001070 <_ZdlPvm@plt>:
+    1070:	ff 25 3a 2f 00 00    	jmp    *0x2f3a(%rip)        # 3fb0 <_ZdlPvm@CXXABI_1.3.9>
+    1076:	68 04 00 00 00       	push   $0x4
+    107b:	e9 a0 ff ff ff       	jmp    1020 <_init+0x20>
+
+0000000000001080 <putchar@plt>:
+    1080:	ff 25 32 2f 00 00    	jmp    *0x2f32(%rip)        # 3fb8 <putchar@GLIBC_2.2.5>
+    1086:	68 05 00 00 00       	push   $0x5
+    108b:	e9 90 ff ff ff       	jmp    1020 <_init+0x20>
+
+0000000000001090 <_ZNSt8ios_base4InitC1Ev@plt>:
+    1090:	ff 25 2a 2f 00 00    	jmp    *0x2f2a(%rip)        # 3fc0 <_ZNSt8ios_base4InitC1Ev@GLIBCXX_3.4>
+    1096:	68 06 00 00 00       	push   $0x6
+    109b:	e9 80 ff ff ff       	jmp    1020 <_init+0x20>
+
+00000000000010a0 <_Unwind_Resume@plt>:
+    10a0:	ff 25 22 2f 00 00    	jmp    *0x2f22(%rip)        # 3fc8 <_Unwind_Resume@GCC_3.0>
+    10a6:	68 07 00 00 00       	push   $0x7
+    10ab:	e9 70 ff ff ff       	jmp    1020 <_init+0x20>
+
+Disassembly of section .plt.got:
+
+00000000000010b0 <__cxa_finalize@plt>:
+    10b0:	ff 25 1a 2f 00 00    	jmp    *0x2f1a(%rip)        # 3fd0 <__cxa_finalize@GLIBC_2.2.5>
+    10b6:	66 90                	xchg   %ax,%ax
+
+Disassembly of section .text:
+
+00000000000010c0 <_start>:
+    10c0:	f3 0f 1e fa          	endbr64 
+    10c4:	31 ed                	xor    %ebp,%ebp
+    10c6:	49 89 d1             	mov    %rdx,%r9
+    10c9:	5e                   	pop    %rsi
+    10ca:	48 89 e2             	mov    %rsp,%rdx
+    10cd:	48 83 e4 f0          	and    $0xfffffffffffffff0,%rsp
+    10d1:	50                   	push   %rax
+    10d2:	54                   	push   %rsp
+    10d3:	45 31 c0             	xor    %r8d,%r8d
+    10d6:	31 c9                	xor    %ecx,%ecx
+    10d8:	48 8d 3d bd 0a 00 00 	lea    0xabd(%rip),%rdi        # 1b9c <main>
+    10df:	ff 15 f3 2e 00 00    	call   *0x2ef3(%rip)        # 3fd8 <__libc_start_main@GLIBC_2.34>
+    10e5:	f4                   	hlt    
+    10e6:	66 2e 0f 1f 84 00 00 	cs nopw 0x0(%rax,%rax,1)
+    10ed:	00 00 00 
+
+00000000000010f0 <deregister_tm_clones>:
+    10f0:	48 8d 3d 31 2f 00 00 	lea    0x2f31(%rip),%rdi        # 4028 <__TMC_END__>
+    10f7:	48 8d 05 2a 2f 00 00 	lea    0x2f2a(%rip),%rax        # 4028 <__TMC_END__>
+    10fe:	48 39 f8             	cmp    %rdi,%rax
+    1101:	74 15                	je     1118 <deregister_tm_clones+0x28>
+    1103:	48 8b 05 d6 2e 00 00 	mov    0x2ed6(%rip),%rax        # 3fe0 <_ITM_deregisterTMCloneTable@Base>
+    110a:	48 85 c0             	test   %rax,%rax
+    110d:	74 09                	je     1118 <deregister_tm_clones+0x28>
+    110f:	ff e0                	jmp    *%rax
+    1111:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+    1118:	c3                   	ret    
+    1119:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+
+0000000000001120 <register_tm_clones>:
+    1120:	48 8d 3d 01 2f 00 00 	lea    0x2f01(%rip),%rdi        # 4028 <__TMC_END__>
+    1127:	48 8d 35 fa 2e 00 00 	lea    0x2efa(%rip),%rsi        # 4028 <__TMC_END__>
+    112e:	48 29 fe             	sub    %rdi,%rsi
+    1131:	48 89 f0             	mov    %rsi,%rax
+    1134:	48 c1 ee 3f          	shr    $0x3f,%rsi
+    1138:	48 c1 f8 03          	sar    $0x3,%rax
+    113c:	48 01 c6             	add    %rax,%rsi
+    113f:	48 d1 fe             	sar    %rsi
+    1142:	74 14                	je     1158 <register_tm_clones+0x38>
+    1144:	48 8b 05 a5 2e 00 00 	mov    0x2ea5(%rip),%rax        # 3ff0 <_ITM_registerTMCloneTable@Base>
+    114b:	48 85 c0             	test   %rax,%rax
+    114e:	74 08                	je     1158 <register_tm_clones+0x38>
+    1150:	ff e0                	jmp    *%rax
+    1152:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+    1158:	c3                   	ret    
+    1159:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+
+0000000000001160 <__do_global_dtors_aux>:
+    1160:	f3 0f 1e fa          	endbr64 
+    1164:	80 3d b6 2e 00 00 00 	cmpb   $0x0,0x2eb6(%rip)        # 4021 <completed.0>
+    116b:	75 2b                	jne    1198 <__do_global_dtors_aux+0x38>
+    116d:	55                   	push   %rbp
+    116e:	48 83 3d 5a 2e 00 00 	cmpq   $0x0,0x2e5a(%rip)        # 3fd0 <__cxa_finalize@GLIBC_2.2.5>
+    1175:	00 
+    1176:	48 89 e5             	mov    %rsp,%rbp
+    1179:	74 0c                	je     1187 <__do_global_dtors_aux+0x27>
+    117b:	48 8b 3d 86 2e 00 00 	mov    0x2e86(%rip),%rdi        # 4008 <__dso_handle>
+    1182:	e8 29 ff ff ff       	call   10b0 <__cxa_finalize@plt>
+    1187:	e8 64 ff ff ff       	call   10f0 <deregister_tm_clones>
+    118c:	c6 05 8e 2e 00 00 01 	movb   $0x1,0x2e8e(%rip)        # 4021 <completed.0>
+    1193:	5d                   	pop    %rbp
+    1194:	c3                   	ret    
+    1195:	0f 1f 00             	nopl   (%rax)
+    1198:	c3                   	ret    
+    1199:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+
+00000000000011a0 <frame_dummy>:
+    11a0:	f3 0f 1e fa          	endbr64 
+    11a4:	e9 77 ff ff ff       	jmp    1120 <register_tm_clones>
+    11a9:	90                   	nop
+
+00000000000011aa <_ZN7BinNodeC1Ev>:
+    11aa:	f3 0f 1e fa          	endbr64 
+    11ae:	55                   	push   %rbp
+    11af:	48 89 e5             	mov    %rsp,%rbp
+    11b2:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    11b6:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    11ba:	f2 0f 10 05 46 0e 00 	movsd  0xe46(%rip),%xmm0        # 2008 <_IO_stdin_used+0x8>
+    11c1:	00 
+    11c2:	f2 0f 11 40 08       	movsd  %xmm0,0x8(%rax)
+    11c7:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    11cb:	48 c7 00 00 00 00 00 	movq   $0x0,(%rax)
+    11d2:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    11d6:	48 c7 40 70 00 00 00 	movq   $0x0,0x70(%rax)
+    11dd:	00 
+    11de:	90                   	nop
+    11df:	5d                   	pop    %rbp
+    11e0:	c3                   	ret    
+    11e1:	90                   	nop
+
+00000000000011e2 <_ZN7BinNode6getKeyEv>:
+    11e2:	f3 0f 1e fa          	endbr64 
+    11e6:	55                   	push   %rbp
+    11e7:	48 89 e5             	mov    %rsp,%rbp
+    11ea:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    11ee:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    11f2:	f2 0f 10 40 08       	movsd  0x8(%rax),%xmm0
+    11f7:	66 48 0f 7e c0       	movq   %xmm0,%rax
+    11fc:	66 48 0f 6e c0       	movq   %rax,%xmm0
+    1201:	5d                   	pop    %rbp
+    1202:	c3                   	ret    
+    1203:	90                   	nop
+
+0000000000001204 <_ZN7BinNode7getLeftEv>:
+    1204:	f3 0f 1e fa          	endbr64 
+    1208:	55                   	push   %rbp
+    1209:	48 89 e5             	mov    %rsp,%rbp
+    120c:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    1210:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    1214:	48 8b 00             	mov    (%rax),%rax
+    1217:	5d                   	pop    %rbp
+    1218:	c3                   	ret    
+    1219:	90                   	nop
+
+000000000000121a <_ZN7BinNode8getRightEv>:
+    121a:	f3 0f 1e fa          	endbr64 
+    121e:	55                   	push   %rbp
+    121f:	48 89 e5             	mov    %rsp,%rbp
+    1222:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    1226:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    122a:	48 8b 40 70          	mov    0x70(%rax),%rax
+    122e:	5d                   	pop    %rbp
+    122f:	c3                   	ret    
+
+0000000000001230 <_ZN7BinNode6setKeyEd>:
+    1230:	f3 0f 1e fa          	endbr64 
+    1234:	55                   	push   %rbp
+    1235:	48 89 e5             	mov    %rsp,%rbp
+    1238:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    123c:	f2 0f 11 45 f0       	movsd  %xmm0,-0x10(%rbp)
+    1241:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    1245:	f2 0f 10 45 f0       	movsd  -0x10(%rbp),%xmm0
+    124a:	f2 0f 11 40 08       	movsd  %xmm0,0x8(%rax)
+    124f:	90                   	nop
+    1250:	5d                   	pop    %rbp
+    1251:	c3                   	ret    
+
+0000000000001252 <_ZN7BinNode7setLeftEPS_>:
+    1252:	f3 0f 1e fa          	endbr64 
+    1256:	55                   	push   %rbp
+    1257:	48 89 e5             	mov    %rsp,%rbp
+    125a:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    125e:	48 89 75 f0          	mov    %rsi,-0x10(%rbp)
+    1262:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    1266:	48 8b 55 f0          	mov    -0x10(%rbp),%rdx
+    126a:	48 89 10             	mov    %rdx,(%rax)
+    126d:	90                   	nop
+    126e:	5d                   	pop    %rbp
+    126f:	c3                   	ret    
+
+0000000000001270 <_ZN7BinNode8setRightEPS_>:
+    1270:	f3 0f 1e fa          	endbr64 
+    1274:	55                   	push   %rbp
+    1275:	48 89 e5             	mov    %rsp,%rbp
+    1278:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    127c:	48 89 75 f0          	mov    %rsi,-0x10(%rbp)
+    1280:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    1284:	48 8b 55 f0          	mov    -0x10(%rbp),%rdx
+    1288:	48 89 50 70          	mov    %rdx,0x70(%rax)
+    128c:	90                   	nop
+    128d:	5d                   	pop    %rbp
+    128e:	c3                   	ret    
+    128f:	90                   	nop
+
+0000000000001290 <_ZN7BinTreeC1Ev>:
+    1290:	f3 0f 1e fa          	endbr64 
+    1294:	55                   	push   %rbp
+    1295:	48 89 e5             	mov    %rsp,%rbp
+    1298:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    129c:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    12a0:	48 c7 00 00 00 00 00 	movq   $0x0,(%rax)
+    12a7:	90                   	nop
+    12a8:	5d                   	pop    %rbp
+    12a9:	c3                   	ret    
+
+00000000000012aa <_ZN7BinTreeD1Ev>:
+    12aa:	f3 0f 1e fa          	endbr64 
+    12ae:	55                   	push   %rbp
+    12af:	48 89 e5             	mov    %rsp,%rbp
+    12b2:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    12b6:	90                   	nop
+    12b7:	5d                   	pop    %rbp
+    12b8:	c3                   	ret    
+    12b9:	90                   	nop
+
+00000000000012ba <_ZN7BinTree7getRootEv>:
+    12ba:	f3 0f 1e fa          	endbr64 
+    12be:	55                   	push   %rbp
+    12bf:	48 89 e5             	mov    %rsp,%rbp
+    12c2:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    12c6:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    12ca:	48 8b 00             	mov    (%rax),%rax
+    12cd:	5d                   	pop    %rbp
+    12ce:	c3                   	ret    
+    12cf:	90                   	nop
+
+00000000000012d0 <_ZN7BinTree8preOrderEv>:
+    12d0:	f3 0f 1e fa          	endbr64 
+    12d4:	55                   	push   %rbp
+    12d5:	48 89 e5             	mov    %rsp,%rbp
+    12d8:	48 83 ec 10          	sub    $0x10,%rsp
+    12dc:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    12e0:	48 8d 05 29 0d 00 00 	lea    0xd29(%rip),%rax        # 2010 <_IO_stdin_used+0x10>
+    12e7:	48 89 c7             	mov    %rax,%rdi
+    12ea:	b8 00 00 00 00       	mov    $0x0,%eax
+    12ef:	e8 3c fd ff ff       	call   1030 <printf@plt>
+    12f4:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    12f8:	48 8b 10             	mov    (%rax),%rdx
+    12fb:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    12ff:	48 89 d6             	mov    %rdx,%rsi
+    1302:	48 89 c7             	mov    %rax,%rdi
+    1305:	e8 04 00 00 00       	call   130e <_ZN7BinTree8preOrderEP7BinNode>
+    130a:	90                   	nop
+    130b:	c9                   	leave  
+    130c:	c3                   	ret    
+    130d:	90                   	nop
+
+000000000000130e <_ZN7BinTree8preOrderEP7BinNode>:
+    130e:	f3 0f 1e fa          	endbr64 
+    1312:	55                   	push   %rbp
+    1313:	48 89 e5             	mov    %rsp,%rbp
+    1316:	48 83 ec 20          	sub    $0x20,%rsp
+    131a:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    131e:	48 89 75 f0          	mov    %rsi,-0x10(%rbp)
+    1322:	48 83 7d f0 00       	cmpq   $0x0,-0x10(%rbp)
+    1327:	0f 84 80 00 00 00    	je     13ad <_ZN7BinTree8preOrderEP7BinNode+0x9f>
+    132d:	48 8b 45 f0          	mov    -0x10(%rbp),%rax
+    1331:	48 89 c7             	mov    %rax,%rdi
+    1334:	e8 a9 fe ff ff       	call   11e2 <_ZN7BinNode6getKeyEv>
+    1339:	f2 0f 11 45 e8       	movsd  %xmm0,-0x18(%rbp)
+    133e:	48 8b 45 f0          	mov    -0x10(%rbp),%rax
+    1342:	48 89 c7             	mov    %rax,%rdi
+    1345:	e8 98 fe ff ff       	call   11e2 <_ZN7BinNode6getKeyEv>
+    134a:	66 0f 28 c8          	movapd %xmm0,%xmm1
+    134e:	f2 0f 59 4d e8       	mulsd  -0x18(%rbp),%xmm1
+    1353:	66 48 0f 7e c8       	movq   %xmm1,%rax
+    1358:	66 48 0f 6e c0       	movq   %rax,%xmm0
+    135d:	48 8d 05 b7 0c 00 00 	lea    0xcb7(%rip),%rax        # 201b <_IO_stdin_used+0x1b>
+    1364:	48 89 c7             	mov    %rax,%rdi
+    1367:	b8 01 00 00 00       	mov    $0x1,%eax
+    136c:	e8 bf fc ff ff       	call   1030 <printf@plt>
+    1371:	48 8b 45 f0          	mov    -0x10(%rbp),%rax
+    1375:	48 89 c7             	mov    %rax,%rdi
+    1378:	e8 87 fe ff ff       	call   1204 <_ZN7BinNode7getLeftEv>
+    137d:	48 89 c2             	mov    %rax,%rdx
+    1380:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    1384:	48 89 d6             	mov    %rdx,%rsi
+    1387:	48 89 c7             	mov    %rax,%rdi
+    138a:	e8 7f ff ff ff       	call   130e <_ZN7BinTree8preOrderEP7BinNode>
+    138f:	48 8b 45 f0          	mov    -0x10(%rbp),%rax
+    1393:	48 89 c7             	mov    %rax,%rdi
+    1396:	e8 7f fe ff ff       	call   121a <_ZN7BinNode8getRightEv>
+    139b:	48 89 c2             	mov    %rax,%rdx
+    139e:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    13a2:	48 89 d6             	mov    %rdx,%rsi
+    13a5:	48 89 c7             	mov    %rax,%rdi
+    13a8:	e8 61 ff ff ff       	call   130e <_ZN7BinTree8preOrderEP7BinNode>
+    13ad:	90                   	nop
+    13ae:	c9                   	leave  
+    13af:	c3                   	ret    
+
+00000000000013b0 <_ZN7BinTree7inOrderEv>:
+    13b0:	f3 0f 1e fa          	endbr64 
+    13b4:	55                   	push   %rbp
+    13b5:	48 89 e5             	mov    %rsp,%rbp
+    13b8:	48 83 ec 10          	sub    $0x10,%rsp
+    13bc:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    13c0:	48 8d 05 58 0c 00 00 	lea    0xc58(%rip),%rax        # 201f <_IO_stdin_used+0x1f>
+    13c7:	48 89 c7             	mov    %rax,%rdi
+    13ca:	b8 00 00 00 00       	mov    $0x0,%eax
+    13cf:	e8 5c fc ff ff       	call   1030 <printf@plt>
+    13d4:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    13d8:	48 8b 10             	mov    (%rax),%rdx
+    13db:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    13df:	48 89 d6             	mov    %rdx,%rsi
+    13e2:	48 89 c7             	mov    %rax,%rdi
+    13e5:	e8 04 00 00 00       	call   13ee <_ZN7BinTree7inOrderEP7BinNode>
+    13ea:	90                   	nop
+    13eb:	c9                   	leave  
+    13ec:	c3                   	ret    
+    13ed:	90                   	nop
+
+00000000000013ee <_ZN7BinTree7inOrderEP7BinNode>:
+    13ee:	f3 0f 1e fa          	endbr64 
+    13f2:	55                   	push   %rbp
+    13f3:	48 89 e5             	mov    %rsp,%rbp
+    13f6:	48 83 ec 20          	sub    $0x20,%rsp
+    13fa:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    13fe:	48 89 75 f0          	mov    %rsi,-0x10(%rbp)
+    1402:	48 83 7d f0 00       	cmpq   $0x0,-0x10(%rbp)
+    1407:	0f 84 80 00 00 00    	je     148d <_ZN7BinTree7inOrderEP7BinNode+0x9f>
+    140d:	48 8b 45 f0          	mov    -0x10(%rbp),%rax
+    1411:	48 89 c7             	mov    %rax,%rdi
+    1414:	e8 eb fd ff ff       	call   1204 <_ZN7BinNode7getLeftEv>
+    1419:	48 89 c2             	mov    %rax,%rdx
+    141c:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    1420:	48 89 d6             	mov    %rdx,%rsi
+    1423:	48 89 c7             	mov    %rax,%rdi
+    1426:	e8 c3 ff ff ff       	call   13ee <_ZN7BinTree7inOrderEP7BinNode>
+    142b:	48 8b 45 f0          	mov    -0x10(%rbp),%rax
+    142f:	48 89 c7             	mov    %rax,%rdi
+    1432:	e8 ab fd ff ff       	call   11e2 <_ZN7BinNode6getKeyEv>
+    1437:	f2 0f 11 45 e8       	movsd  %xmm0,-0x18(%rbp)
+    143c:	48 8b 45 f0          	mov    -0x10(%rbp),%rax
+    1440:	48 89 c7             	mov    %rax,%rdi
+    1443:	e8 9a fd ff ff       	call   11e2 <_ZN7BinNode6getKeyEv>
+    1448:	66 0f 28 c8          	movapd %xmm0,%xmm1
+    144c:	f2 0f 59 4d e8       	mulsd  -0x18(%rbp),%xmm1
+    1451:	66 48 0f 7e c8       	movq   %xmm1,%rax
+    1456:	66 48 0f 6e c0       	movq   %rax,%xmm0
+    145b:	48 8d 05 b9 0b 00 00 	lea    0xbb9(%rip),%rax        # 201b <_IO_stdin_used+0x1b>
+    1462:	48 89 c7             	mov    %rax,%rdi
+    1465:	b8 01 00 00 00       	mov    $0x1,%eax
+    146a:	e8 c1 fb ff ff       	call   1030 <printf@plt>
+    146f:	48 8b 45 f0          	mov    -0x10(%rbp),%rax
+    1473:	48 89 c7             	mov    %rax,%rdi
+    1476:	e8 9f fd ff ff       	call   121a <_ZN7BinNode8getRightEv>
+    147b:	48 89 c2             	mov    %rax,%rdx
+    147e:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    1482:	48 89 d6             	mov    %rdx,%rsi
+    1485:	48 89 c7             	mov    %rax,%rdi
+    1488:	e8 61 ff ff ff       	call   13ee <_ZN7BinTree7inOrderEP7BinNode>
+    148d:	90                   	nop
+    148e:	c9                   	leave  
+    148f:	c3                   	ret    
+
+0000000000001490 <_ZN7BinTree9postOrderEv>:
+    1490:	f3 0f 1e fa          	endbr64 
+    1494:	55                   	push   %rbp
+    1495:	48 89 e5             	mov    %rsp,%rbp
+    1498:	48 83 ec 10          	sub    $0x10,%rsp
+    149c:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    14a0:	48 8d 05 82 0b 00 00 	lea    0xb82(%rip),%rax        # 2029 <_IO_stdin_used+0x29>
+    14a7:	48 89 c7             	mov    %rax,%rdi
+    14aa:	b8 00 00 00 00       	mov    $0x0,%eax
+    14af:	e8 7c fb ff ff       	call   1030 <printf@plt>
+    14b4:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    14b8:	48 8b 00             	mov    (%rax),%rax
+    14bb:	48 89 c7             	mov    %rax,%rdi
+    14be:	e8 9a 09 00 00       	call   1e5d <spostOrder>
+    14c3:	90                   	nop
+    14c4:	c9                   	leave  
+    14c5:	c3                   	ret    
+
+00000000000014c6 <_ZN7BinTree9postOrderEP7BinNode>:
+    14c6:	f3 0f 1e fa          	endbr64 
+    14ca:	55                   	push   %rbp
+    14cb:	48 89 e5             	mov    %rsp,%rbp
+    14ce:	48 83 ec 20          	sub    $0x20,%rsp
+    14d2:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    14d6:	48 89 75 f0          	mov    %rsi,-0x10(%rbp)
+    14da:	48 83 7d f0 00       	cmpq   $0x0,-0x10(%rbp)
+    14df:	0f 84 80 00 00 00    	je     1565 <_ZN7BinTree9postOrderEP7BinNode+0x9f>
+    14e5:	48 8b 45 f0          	mov    -0x10(%rbp),%rax
+    14e9:	48 89 c7             	mov    %rax,%rdi
+    14ec:	e8 13 fd ff ff       	call   1204 <_ZN7BinNode7getLeftEv>
+    14f1:	48 89 c2             	mov    %rax,%rdx
+    14f4:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    14f8:	48 89 d6             	mov    %rdx,%rsi
+    14fb:	48 89 c7             	mov    %rax,%rdi
+    14fe:	e8 c3 ff ff ff       	call   14c6 <_ZN7BinTree9postOrderEP7BinNode>
+    1503:	48 8b 45 f0          	mov    -0x10(%rbp),%rax
+    1507:	48 89 c7             	mov    %rax,%rdi
+    150a:	e8 0b fd ff ff       	call   121a <_ZN7BinNode8getRightEv>
+    150f:	48 89 c2             	mov    %rax,%rdx
+    1512:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    1516:	48 89 d6             	mov    %rdx,%rsi
+    1519:	48 89 c7             	mov    %rax,%rdi
+    151c:	e8 a5 ff ff ff       	call   14c6 <_ZN7BinTree9postOrderEP7BinNode>
+    1521:	48 8b 45 f0          	mov    -0x10(%rbp),%rax
+    1525:	48 89 c7             	mov    %rax,%rdi
+    1528:	e8 b5 fc ff ff       	call   11e2 <_ZN7BinNode6getKeyEv>
+    152d:	f2 0f 11 45 e8       	movsd  %xmm0,-0x18(%rbp)
+    1532:	48 8b 45 f0          	mov    -0x10(%rbp),%rax
+    1536:	48 89 c7             	mov    %rax,%rdi
+    1539:	e8 a4 fc ff ff       	call   11e2 <_ZN7BinNode6getKeyEv>
+    153e:	66 0f 28 c8          	movapd %xmm0,%xmm1
+    1542:	f2 0f 59 4d e8       	mulsd  -0x18(%rbp),%xmm1
+    1547:	66 48 0f 7e c8       	movq   %xmm1,%rax
+    154c:	66 48 0f 6e c0       	movq   %rax,%xmm0
+    1551:	48 8d 05 c3 0a 00 00 	lea    0xac3(%rip),%rax        # 201b <_IO_stdin_used+0x1b>
+    1558:	48 89 c7             	mov    %rax,%rdi
+    155b:	b8 01 00 00 00       	mov    $0x1,%eax
+    1560:	e8 cb fa ff ff       	call   1030 <printf@plt>
+    1565:	90                   	nop
+    1566:	c9                   	leave  
+    1567:	c3                   	ret    
+
+0000000000001568 <_ZN7BinTree6insertEdP7BinNode>:
+    1568:	f3 0f 1e fa          	endbr64 
+    156c:	55                   	push   %rbp
+    156d:	48 89 e5             	mov    %rsp,%rbp
+    1570:	53                   	push   %rbx
+    1571:	48 83 ec 28          	sub    $0x28,%rsp
+    1575:	48 89 7d e8          	mov    %rdi,-0x18(%rbp)
+    1579:	f2 0f 11 45 e0       	movsd  %xmm0,-0x20(%rbp)
+    157e:	48 89 75 d8          	mov    %rsi,-0x28(%rbp)
+    1582:	48 8b 45 d8          	mov    -0x28(%rbp),%rax
+    1586:	48 89 c7             	mov    %rax,%rdi
+    1589:	e8 54 fc ff ff       	call   11e2 <_ZN7BinNode6getKeyEv>
+    158e:	66 48 0f 7e c0       	movq   %xmm0,%rax
+    1593:	66 48 0f 6e d0       	movq   %rax,%xmm2
+    1598:	66 0f 2f 55 e0       	comisd -0x20(%rbp),%xmm2
+    159d:	0f 97 c0             	seta   %al
+    15a0:	84 c0                	test   %al,%al
+    15a2:	0f 84 90 00 00 00    	je     1638 <_ZN7BinTree6insertEdP7BinNode+0xd0>
+    15a8:	48 8b 45 d8          	mov    -0x28(%rbp),%rax
+    15ac:	48 89 c7             	mov    %rax,%rdi
+    15af:	e8 50 fc ff ff       	call   1204 <_ZN7BinNode7getLeftEv>
+    15b4:	48 85 c0             	test   %rax,%rax
+    15b7:	0f 95 c0             	setne  %al
+    15ba:	84 c0                	test   %al,%al
+    15bc:	74 2c                	je     15ea <_ZN7BinTree6insertEdP7BinNode+0x82>
+    15be:	48 8b 45 d8          	mov    -0x28(%rbp),%rax
+    15c2:	48 89 c7             	mov    %rax,%rdi
+    15c5:	e8 3a fc ff ff       	call   1204 <_ZN7BinNode7getLeftEv>
+    15ca:	48 89 c1             	mov    %rax,%rcx
+    15cd:	48 8b 55 e0          	mov    -0x20(%rbp),%rdx
+    15d1:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    15d5:	48 89 ce             	mov    %rcx,%rsi
+    15d8:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    15dd:	48 89 c7             	mov    %rax,%rdi
+    15e0:	e8 83 ff ff ff       	call   1568 <_ZN7BinTree6insertEdP7BinNode>
+    15e5:	e9 3b 01 00 00       	jmp    1725 <_ZN7BinTree6insertEdP7BinNode+0x1bd>
+    15ea:	48 8b 5d d8          	mov    -0x28(%rbp),%rbx
+    15ee:	bf 78 00 00 00       	mov    $0x78,%edi
+    15f3:	e8 68 fa ff ff       	call   1060 <_Znwm@plt>
+    15f8:	48 89 c6             	mov    %rax,%rsi
+    15fb:	48 89 75 d0          	mov    %rsi,-0x30(%rbp)
+    15ff:	48 89 f7             	mov    %rsi,%rdi
+    1602:	e8 a3 fb ff ff       	call   11aa <_ZN7BinNodeC1Ev>
+    1607:	48 8b 75 d0          	mov    -0x30(%rbp),%rsi
+    160b:	48 89 df             	mov    %rbx,%rdi
+    160e:	e8 3f fc ff ff       	call   1252 <_ZN7BinNode7setLeftEPS_>
+    1613:	48 8b 45 d8          	mov    -0x28(%rbp),%rax
+    1617:	48 89 c7             	mov    %rax,%rdi
+    161a:	e8 e5 fb ff ff       	call   1204 <_ZN7BinNode7getLeftEv>
+    161f:	48 89 c2             	mov    %rax,%rdx
+    1622:	48 8b 45 e0          	mov    -0x20(%rbp),%rax
+    1626:	66 48 0f 6e c0       	movq   %rax,%xmm0
+    162b:	48 89 d7             	mov    %rdx,%rdi
+    162e:	e8 fd fb ff ff       	call   1230 <_ZN7BinNode6setKeyEd>
+    1633:	e9 ed 00 00 00       	jmp    1725 <_ZN7BinTree6insertEdP7BinNode+0x1bd>
+    1638:	48 8b 45 d8          	mov    -0x28(%rbp),%rax
+    163c:	48 89 c7             	mov    %rax,%rdi
+    163f:	e8 9e fb ff ff       	call   11e2 <_ZN7BinNode6getKeyEv>
+    1644:	f2 0f 10 4d e0       	movsd  -0x20(%rbp),%xmm1
+    1649:	66 0f 2f c8          	comisd %xmm0,%xmm1
+    164d:	0f 93 c0             	setae  %al
+    1650:	84 c0                	test   %al,%al
+    1652:	0f 84 cd 00 00 00    	je     1725 <_ZN7BinTree6insertEdP7BinNode+0x1bd>
+    1658:	48 8b 45 d8          	mov    -0x28(%rbp),%rax
+    165c:	48 89 c7             	mov    %rax,%rdi
+    165f:	e8 b6 fb ff ff       	call   121a <_ZN7BinNode8getRightEv>
+    1664:	48 85 c0             	test   %rax,%rax
+    1667:	0f 95 c0             	setne  %al
+    166a:	84 c0                	test   %al,%al
+    166c:	74 2c                	je     169a <_ZN7BinTree6insertEdP7BinNode+0x132>
+    166e:	48 8b 45 d8          	mov    -0x28(%rbp),%rax
+    1672:	48 89 c7             	mov    %rax,%rdi
+    1675:	e8 a0 fb ff ff       	call   121a <_ZN7BinNode8getRightEv>
+    167a:	48 89 c1             	mov    %rax,%rcx
+    167d:	48 8b 55 e0          	mov    -0x20(%rbp),%rdx
+    1681:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1685:	48 89 ce             	mov    %rcx,%rsi
+    1688:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    168d:	48 89 c7             	mov    %rax,%rdi
+    1690:	e8 d3 fe ff ff       	call   1568 <_ZN7BinTree6insertEdP7BinNode>
+    1695:	e9 8b 00 00 00       	jmp    1725 <_ZN7BinTree6insertEdP7BinNode+0x1bd>
+    169a:	48 8b 5d d8          	mov    -0x28(%rbp),%rbx
+    169e:	bf 78 00 00 00       	mov    $0x78,%edi
+    16a3:	e8 b8 f9 ff ff       	call   1060 <_Znwm@plt>
+    16a8:	48 89 c6             	mov    %rax,%rsi
+    16ab:	48 89 75 d0          	mov    %rsi,-0x30(%rbp)
+    16af:	48 89 f7             	mov    %rsi,%rdi
+    16b2:	e8 f3 fa ff ff       	call   11aa <_ZN7BinNodeC1Ev>
+    16b7:	48 8b 75 d0          	mov    -0x30(%rbp),%rsi
+    16bb:	48 89 df             	mov    %rbx,%rdi
+    16be:	e8 ad fb ff ff       	call   1270 <_ZN7BinNode8setRightEPS_>
+    16c3:	48 8b 45 d8          	mov    -0x28(%rbp),%rax
+    16c7:	48 89 c7             	mov    %rax,%rdi
+    16ca:	e8 4b fb ff ff       	call   121a <_ZN7BinNode8getRightEv>
+    16cf:	48 89 c2             	mov    %rax,%rdx
+    16d2:	48 8b 45 e0          	mov    -0x20(%rbp),%rax
+    16d6:	66 48 0f 6e c0       	movq   %rax,%xmm0
+    16db:	48 89 d7             	mov    %rdx,%rdi
+    16de:	e8 4d fb ff ff       	call   1230 <_ZN7BinNode6setKeyEd>
+    16e3:	eb 40                	jmp    1725 <_ZN7BinTree6insertEdP7BinNode+0x1bd>
+    16e5:	f3 0f 1e fa          	endbr64 
+    16e9:	48 89 c3             	mov    %rax,%rbx
+    16ec:	be 78 00 00 00       	mov    $0x78,%esi
+    16f1:	48 8b 7d d0          	mov    -0x30(%rbp),%rdi
+    16f5:	e8 76 f9 ff ff       	call   1070 <_ZdlPvm@plt>
+    16fa:	48 89 d8             	mov    %rbx,%rax
+    16fd:	48 89 c7             	mov    %rax,%rdi
+    1700:	e8 9b f9 ff ff       	call   10a0 <_Unwind_Resume@plt>
+    1705:	f3 0f 1e fa          	endbr64 
+    1709:	48 89 c3             	mov    %rax,%rbx
+    170c:	be 78 00 00 00       	mov    $0x78,%esi
+    1711:	48 8b 7d d0          	mov    -0x30(%rbp),%rdi
+    1715:	e8 56 f9 ff ff       	call   1070 <_ZdlPvm@plt>
+    171a:	48 89 d8             	mov    %rbx,%rax
+    171d:	48 89 c7             	mov    %rax,%rdi
+    1720:	e8 7b f9 ff ff       	call   10a0 <_Unwind_Resume@plt>
+    1725:	90                   	nop
+    1726:	48 8b 5d f8          	mov    -0x8(%rbp),%rbx
+    172a:	c9                   	leave  
+    172b:	c3                   	ret    
+
+000000000000172c <_ZN7BinTree6insertEd>:
+    172c:	f3 0f 1e fa          	endbr64 
+    1730:	55                   	push   %rbp
+    1731:	48 89 e5             	mov    %rsp,%rbp
+    1734:	41 54                	push   %r12
+    1736:	53                   	push   %rbx
+    1737:	48 83 ec 10          	sub    $0x10,%rsp
+    173b:	48 89 7d e8          	mov    %rdi,-0x18(%rbp)
+    173f:	f2 0f 11 45 e0       	movsd  %xmm0,-0x20(%rbp)
+    1744:	48 8b 45 e0          	mov    -0x20(%rbp),%rax
+    1748:	66 48 0f 6e c0       	movq   %rax,%xmm0
+    174d:	e8 ee f8 ff ff       	call   1040 <sqrt@plt>
+    1752:	66 48 0f 7e c0       	movq   %xmm0,%rax
+    1757:	48 89 45 e0          	mov    %rax,-0x20(%rbp)
+    175b:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    175f:	48 8b 00             	mov    (%rax),%rax
+    1762:	48 85 c0             	test   %rax,%rax
+    1765:	74 21                	je     1788 <_ZN7BinTree6insertEd+0x5c>
+    1767:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    176b:	48 8b 08             	mov    (%rax),%rcx
+    176e:	48 8b 55 e0          	mov    -0x20(%rbp),%rdx
+    1772:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1776:	48 89 ce             	mov    %rcx,%rsi
+    1779:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    177e:	48 89 c7             	mov    %rax,%rdi
+    1781:	e8 e2 fd ff ff       	call   1568 <_ZN7BinTree6insertEdP7BinNode>
+    1786:	eb 7d                	jmp    1805 <_ZN7BinTree6insertEd+0xd9>
+    1788:	bf 78 00 00 00       	mov    $0x78,%edi
+    178d:	e8 ce f8 ff ff       	call   1060 <_Znwm@plt>
+    1792:	48 89 c3             	mov    %rax,%rbx
+    1795:	48 89 df             	mov    %rbx,%rdi
+    1798:	e8 0d fa ff ff       	call   11aa <_ZN7BinNodeC1Ev>
+    179d:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    17a1:	48 89 18             	mov    %rbx,(%rax)
+    17a4:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    17a8:	48 8b 00             	mov    (%rax),%rax
+    17ab:	48 8b 55 e0          	mov    -0x20(%rbp),%rdx
+    17af:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    17b4:	48 89 c7             	mov    %rax,%rdi
+    17b7:	e8 74 fa ff ff       	call   1230 <_ZN7BinNode6setKeyEd>
+    17bc:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    17c0:	48 8b 00             	mov    (%rax),%rax
+    17c3:	be 00 00 00 00       	mov    $0x0,%esi
+    17c8:	48 89 c7             	mov    %rax,%rdi
+    17cb:	e8 82 fa ff ff       	call   1252 <_ZN7BinNode7setLeftEPS_>
+    17d0:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    17d4:	48 8b 00             	mov    (%rax),%rax
+    17d7:	be 00 00 00 00       	mov    $0x0,%esi
+    17dc:	48 89 c7             	mov    %rax,%rdi
+    17df:	e8 8c fa ff ff       	call   1270 <_ZN7BinNode8setRightEPS_>
+    17e4:	eb 1f                	jmp    1805 <_ZN7BinTree6insertEd+0xd9>
+    17e6:	f3 0f 1e fa          	endbr64 
+    17ea:	49 89 c4             	mov    %rax,%r12
+    17ed:	be 78 00 00 00       	mov    $0x78,%esi
+    17f2:	48 89 df             	mov    %rbx,%rdi
+    17f5:	e8 76 f8 ff ff       	call   1070 <_ZdlPvm@plt>
+    17fa:	4c 89 e0             	mov    %r12,%rax
+    17fd:	48 89 c7             	mov    %rax,%rdi
+    1800:	e8 9b f8 ff ff       	call   10a0 <_Unwind_Resume@plt>
+    1805:	48 83 c4 10          	add    $0x10,%rsp
+    1809:	5b                   	pop    %rbx
+    180a:	41 5c                	pop    %r12
+    180c:	5d                   	pop    %rbp
+    180d:	c3                   	ret    
+
+000000000000180e <_ZN7BinTree6searchEdP7BinNode>:
+    180e:	f3 0f 1e fa          	endbr64 
+    1812:	55                   	push   %rbp
+    1813:	48 89 e5             	mov    %rsp,%rbp
+    1816:	48 83 ec 20          	sub    $0x20,%rsp
+    181a:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    181e:	f2 0f 11 45 f0       	movsd  %xmm0,-0x10(%rbp)
+    1823:	48 89 75 e8          	mov    %rsi,-0x18(%rbp)
+    1827:	48 83 7d e8 00       	cmpq   $0x0,-0x18(%rbp)
+    182c:	0f 84 b0 00 00 00    	je     18e2 <_ZN7BinTree6searchEdP7BinNode+0xd4>
+    1832:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1836:	48 89 c7             	mov    %rax,%rdi
+    1839:	e8 a4 f9 ff ff       	call   11e2 <_ZN7BinNode6getKeyEv>
+    183e:	66 48 0f 7e c0       	movq   %xmm0,%rax
+    1843:	66 48 0f 6e c8       	movq   %rax,%xmm1
+    1848:	66 0f 2e 4d f0       	ucomisd -0x10(%rbp),%xmm1
+    184d:	0f 9b c2             	setnp  %dl
+    1850:	b9 00 00 00 00       	mov    $0x0,%ecx
+    1855:	66 48 0f 6e d0       	movq   %rax,%xmm2
+    185a:	66 0f 2e 55 f0       	ucomisd -0x10(%rbp),%xmm2
+    185f:	89 c8                	mov    %ecx,%eax
+    1861:	0f 44 c2             	cmove  %edx,%eax
+    1864:	84 c0                	test   %al,%al
+    1866:	74 06                	je     186e <_ZN7BinTree6searchEdP7BinNode+0x60>
+    1868:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    186c:	eb 79                	jmp    18e7 <_ZN7BinTree6searchEdP7BinNode+0xd9>
+    186e:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1872:	48 89 c7             	mov    %rax,%rdi
+    1875:	e8 68 f9 ff ff       	call   11e2 <_ZN7BinNode6getKeyEv>
+    187a:	66 48 0f 7e c0       	movq   %xmm0,%rax
+    187f:	66 48 0f 6e d8       	movq   %rax,%xmm3
+    1884:	66 0f 2f 5d f0       	comisd -0x10(%rbp),%xmm3
+    1889:	0f 97 c0             	seta   %al
+    188c:	84 c0                	test   %al,%al
+    188e:	74 29                	je     18b9 <_ZN7BinTree6searchEdP7BinNode+0xab>
+    1890:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1894:	48 89 c7             	mov    %rax,%rdi
+    1897:	e8 68 f9 ff ff       	call   1204 <_ZN7BinNode7getLeftEv>
+    189c:	48 89 c1             	mov    %rax,%rcx
+    189f:	48 8b 55 f0          	mov    -0x10(%rbp),%rdx
+    18a3:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    18a7:	48 89 ce             	mov    %rcx,%rsi
+    18aa:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    18af:	48 89 c7             	mov    %rax,%rdi
+    18b2:	e8 57 ff ff ff       	call   180e <_ZN7BinTree6searchEdP7BinNode>
+    18b7:	eb 2e                	jmp    18e7 <_ZN7BinTree6searchEdP7BinNode+0xd9>
+    18b9:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    18bd:	48 89 c7             	mov    %rax,%rdi
+    18c0:	e8 55 f9 ff ff       	call   121a <_ZN7BinNode8getRightEv>
+    18c5:	48 89 c1             	mov    %rax,%rcx
+    18c8:	48 8b 55 f0          	mov    -0x10(%rbp),%rdx
+    18cc:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    18d0:	48 89 ce             	mov    %rcx,%rsi
+    18d3:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    18d8:	48 89 c7             	mov    %rax,%rdi
+    18db:	e8 2e ff ff ff       	call   180e <_ZN7BinTree6searchEdP7BinNode>
+    18e0:	eb 05                	jmp    18e7 <_ZN7BinTree6searchEdP7BinNode+0xd9>
+    18e2:	b8 00 00 00 00       	mov    $0x0,%eax
+    18e7:	c9                   	leave  
+    18e8:	c3                   	ret    
+    18e9:	90                   	nop
+
+00000000000018ea <_ZN7BinTree6searchEd>:
+    18ea:	f3 0f 1e fa          	endbr64 
+    18ee:	55                   	push   %rbp
+    18ef:	48 89 e5             	mov    %rsp,%rbp
+    18f2:	48 83 ec 10          	sub    $0x10,%rsp
+    18f6:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    18fa:	f2 0f 11 45 f0       	movsd  %xmm0,-0x10(%rbp)
+    18ff:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    1903:	48 8b 08             	mov    (%rax),%rcx
+    1906:	48 8b 55 f0          	mov    -0x10(%rbp),%rdx
+    190a:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    190e:	48 89 ce             	mov    %rcx,%rsi
+    1911:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    1916:	48 89 c7             	mov    %rax,%rdi
+    1919:	e8 f0 fe ff ff       	call   180e <_ZN7BinTree6searchEdP7BinNode>
+    191e:	c9                   	leave  
+    191f:	c3                   	ret    
+
+0000000000001920 <_ZN7BinTree11destroyTreeEP7BinNode>:
+    1920:	f3 0f 1e fa          	endbr64 
+    1924:	55                   	push   %rbp
+    1925:	48 89 e5             	mov    %rsp,%rbp
+    1928:	48 83 ec 10          	sub    $0x10,%rsp
+    192c:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    1930:	48 89 75 f0          	mov    %rsi,-0x10(%rbp)
+    1934:	48 83 7d f0 00       	cmpq   $0x0,-0x10(%rbp)
+    1939:	74 52                	je     198d <_ZN7BinTree11destroyTreeEP7BinNode+0x6d>
+    193b:	48 8b 45 f0          	mov    -0x10(%rbp),%rax
+    193f:	48 89 c7             	mov    %rax,%rdi
+    1942:	e8 bd f8 ff ff       	call   1204 <_ZN7BinNode7getLeftEv>
+    1947:	48 89 c2             	mov    %rax,%rdx
+    194a:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    194e:	48 89 d6             	mov    %rdx,%rsi
+    1951:	48 89 c7             	mov    %rax,%rdi
+    1954:	e8 c7 ff ff ff       	call   1920 <_ZN7BinTree11destroyTreeEP7BinNode>
+    1959:	48 8b 45 f0          	mov    -0x10(%rbp),%rax
+    195d:	48 89 c7             	mov    %rax,%rdi
+    1960:	e8 b5 f8 ff ff       	call   121a <_ZN7BinNode8getRightEv>
+    1965:	48 89 c2             	mov    %rax,%rdx
+    1968:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    196c:	48 89 d6             	mov    %rdx,%rsi
+    196f:	48 89 c7             	mov    %rax,%rdi
+    1972:	e8 a9 ff ff ff       	call   1920 <_ZN7BinTree11destroyTreeEP7BinNode>
+    1977:	48 8b 45 f0          	mov    -0x10(%rbp),%rax
+    197b:	48 85 c0             	test   %rax,%rax
+    197e:	74 0d                	je     198d <_ZN7BinTree11destroyTreeEP7BinNode+0x6d>
+    1980:	be 78 00 00 00       	mov    $0x78,%esi
+    1985:	48 89 c7             	mov    %rax,%rdi
+    1988:	e8 e3 f6 ff ff       	call   1070 <_ZdlPvm@plt>
+    198d:	90                   	nop
+    198e:	c9                   	leave  
+    198f:	c3                   	ret    
+
+0000000000001990 <_ZN7BinTree11destroyTreeEv>:
+    1990:	f3 0f 1e fa          	endbr64 
+    1994:	55                   	push   %rbp
+    1995:	48 89 e5             	mov    %rsp,%rbp
+    1998:	48 83 ec 10          	sub    $0x10,%rsp
+    199c:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    19a0:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    19a4:	48 8b 10             	mov    (%rax),%rdx
+    19a7:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    19ab:	48 89 d6             	mov    %rdx,%rsi
+    19ae:	48 89 c7             	mov    %rax,%rdi
+    19b1:	e8 6a ff ff ff       	call   1920 <_ZN7BinTree11destroyTreeEP7BinNode>
+    19b6:	90                   	nop
+    19b7:	c9                   	leave  
+    19b8:	c3                   	ret    
+    19b9:	90                   	nop
+
+00000000000019ba <_ZN7BinTree6heightEv>:
+    19ba:	f3 0f 1e fa          	endbr64 
+    19be:	55                   	push   %rbp
+    19bf:	48 89 e5             	mov    %rsp,%rbp
+    19c2:	48 83 ec 10          	sub    $0x10,%rsp
+    19c6:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    19ca:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    19ce:	48 8b 10             	mov    (%rax),%rdx
+    19d1:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    19d5:	48 89 d6             	mov    %rdx,%rsi
+    19d8:	48 89 c7             	mov    %rax,%rdi
+    19db:	e8 02 00 00 00       	call   19e2 <_ZN7BinTree6heightEP7BinNode>
+    19e0:	c9                   	leave  
+    19e1:	c3                   	ret    
+
+00000000000019e2 <_ZN7BinTree6heightEP7BinNode>:
+    19e2:	f3 0f 1e fa          	endbr64 
+    19e6:	55                   	push   %rbp
+    19e7:	48 89 e5             	mov    %rsp,%rbp
+    19ea:	48 83 ec 20          	sub    $0x20,%rsp
+    19ee:	48 89 7d e8          	mov    %rdi,-0x18(%rbp)
+    19f2:	48 89 75 e0          	mov    %rsi,-0x20(%rbp)
+    19f6:	48 83 7d e0 00       	cmpq   $0x0,-0x20(%rbp)
+    19fb:	75 07                	jne    1a04 <_ZN7BinTree6heightEP7BinNode+0x22>
+    19fd:	b8 00 00 00 00       	mov    $0x0,%eax
+    1a02:	eb 58                	jmp    1a5c <_ZN7BinTree6heightEP7BinNode+0x7a>
+    1a04:	48 8b 45 e0          	mov    -0x20(%rbp),%rax
+    1a08:	48 89 c7             	mov    %rax,%rdi
+    1a0b:	e8 f4 f7 ff ff       	call   1204 <_ZN7BinNode7getLeftEv>
+    1a10:	48 89 c2             	mov    %rax,%rdx
+    1a13:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1a17:	48 89 d6             	mov    %rdx,%rsi
+    1a1a:	48 89 c7             	mov    %rax,%rdi
+    1a1d:	e8 c0 ff ff ff       	call   19e2 <_ZN7BinTree6heightEP7BinNode>
+    1a22:	89 45 f8             	mov    %eax,-0x8(%rbp)
+    1a25:	48 8b 45 e0          	mov    -0x20(%rbp),%rax
+    1a29:	48 89 c7             	mov    %rax,%rdi
+    1a2c:	e8 e9 f7 ff ff       	call   121a <_ZN7BinNode8getRightEv>
+    1a31:	48 89 c2             	mov    %rax,%rdx
+    1a34:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1a38:	48 89 d6             	mov    %rdx,%rsi
+    1a3b:	48 89 c7             	mov    %rax,%rdi
+    1a3e:	e8 9f ff ff ff       	call   19e2 <_ZN7BinTree6heightEP7BinNode>
+    1a43:	89 45 fc             	mov    %eax,-0x4(%rbp)
+    1a46:	8b 45 f8             	mov    -0x8(%rbp),%eax
+    1a49:	3b 45 fc             	cmp    -0x4(%rbp),%eax
+    1a4c:	7e 08                	jle    1a56 <_ZN7BinTree6heightEP7BinNode+0x74>
+    1a4e:	8b 45 f8             	mov    -0x8(%rbp),%eax
+    1a51:	83 c0 01             	add    $0x1,%eax
+    1a54:	eb 06                	jmp    1a5c <_ZN7BinTree6heightEP7BinNode+0x7a>
+    1a56:	8b 45 fc             	mov    -0x4(%rbp),%eax
+    1a59:	83 c0 01             	add    $0x1,%eax
+    1a5c:	c9                   	leave  
+    1a5d:	c3                   	ret    
+
+0000000000001a5e <_ZN7BinTree15printLevelOrderEv>:
+    1a5e:	f3 0f 1e fa          	endbr64 
+    1a62:	55                   	push   %rbp
+    1a63:	48 89 e5             	mov    %rsp,%rbp
+    1a66:	48 83 ec 10          	sub    $0x10,%rsp
+    1a6a:	48 89 7d f8          	mov    %rdi,-0x8(%rbp)
+    1a6e:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    1a72:	48 8b 10             	mov    (%rax),%rdx
+    1a75:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    1a79:	48 89 d6             	mov    %rdx,%rsi
+    1a7c:	48 89 c7             	mov    %rax,%rdi
+    1a7f:	e8 04 00 00 00       	call   1a88 <_ZN7BinTree15printLevelOrderEP7BinNode>
+    1a84:	90                   	nop
+    1a85:	c9                   	leave  
+    1a86:	c3                   	ret    
+    1a87:	90                   	nop
+
+0000000000001a88 <_ZN7BinTree15printLevelOrderEP7BinNode>:
+    1a88:	f3 0f 1e fa          	endbr64 
+    1a8c:	55                   	push   %rbp
+    1a8d:	48 89 e5             	mov    %rsp,%rbp
+    1a90:	48 83 ec 20          	sub    $0x20,%rsp
+    1a94:	48 89 7d e8          	mov    %rdi,-0x18(%rbp)
+    1a98:	48 89 75 e0          	mov    %rsi,-0x20(%rbp)
+    1a9c:	48 8b 55 e0          	mov    -0x20(%rbp),%rdx
+    1aa0:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1aa4:	48 89 d6             	mov    %rdx,%rsi
+    1aa7:	48 89 c7             	mov    %rax,%rdi
+    1aaa:	e8 33 ff ff ff       	call   19e2 <_ZN7BinTree6heightEP7BinNode>
+    1aaf:	89 45 fc             	mov    %eax,-0x4(%rbp)
+    1ab2:	c7 45 f8 01 00 00 00 	movl   $0x1,-0x8(%rbp)
+    1ab9:	eb 24                	jmp    1adf <_ZN7BinTree15printLevelOrderEP7BinNode+0x57>
+    1abb:	8b 55 f8             	mov    -0x8(%rbp),%edx
+    1abe:	48 8b 4d e0          	mov    -0x20(%rbp),%rcx
+    1ac2:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1ac6:	48 89 ce             	mov    %rcx,%rsi
+    1ac9:	48 89 c7             	mov    %rax,%rdi
+    1acc:	e8 1b 00 00 00       	call   1aec <_ZN7BinTree17printCurrentLevelEP7BinNodei>
+    1ad1:	bf 0a 00 00 00       	mov    $0xa,%edi
+    1ad6:	e8 a5 f5 ff ff       	call   1080 <putchar@plt>
+    1adb:	83 45 f8 01          	addl   $0x1,-0x8(%rbp)
+    1adf:	8b 45 f8             	mov    -0x8(%rbp),%eax
+    1ae2:	3b 45 fc             	cmp    -0x4(%rbp),%eax
+    1ae5:	7e d4                	jle    1abb <_ZN7BinTree15printLevelOrderEP7BinNode+0x33>
+    1ae7:	90                   	nop
+    1ae8:	90                   	nop
+    1ae9:	c9                   	leave  
+    1aea:	c3                   	ret    
+    1aeb:	90                   	nop
+
+0000000000001aec <_ZN7BinTree17printCurrentLevelEP7BinNodei>:
+    1aec:	f3 0f 1e fa          	endbr64 
+    1af0:	55                   	push   %rbp
+    1af1:	48 89 e5             	mov    %rsp,%rbp
+    1af4:	53                   	push   %rbx
+    1af5:	48 83 ec 28          	sub    $0x28,%rsp
+    1af9:	48 89 7d e8          	mov    %rdi,-0x18(%rbp)
+    1afd:	48 89 75 e0          	mov    %rsi,-0x20(%rbp)
+    1b01:	89 55 dc             	mov    %edx,-0x24(%rbp)
+    1b04:	48 83 7d e0 00       	cmpq   $0x0,-0x20(%rbp)
+    1b09:	0f 84 86 00 00 00    	je     1b95 <_ZN7BinTree17printCurrentLevelEP7BinNodei+0xa9>
+    1b0f:	83 7d dc 01          	cmpl   $0x1,-0x24(%rbp)
+    1b13:	75 2c                	jne    1b41 <_ZN7BinTree17printCurrentLevelEP7BinNodei+0x55>
+    1b15:	48 8b 45 e0          	mov    -0x20(%rbp),%rax
+    1b19:	48 89 c7             	mov    %rax,%rdi
+    1b1c:	e8 c1 f6 ff ff       	call   11e2 <_ZN7BinNode6getKeyEv>
+    1b21:	66 48 0f 7e c0       	movq   %xmm0,%rax
+    1b26:	66 48 0f 6e c0       	movq   %rax,%xmm0
+    1b2b:	48 8d 05 e9 04 00 00 	lea    0x4e9(%rip),%rax        # 201b <_IO_stdin_used+0x1b>
+    1b32:	48 89 c7             	mov    %rax,%rdi
+    1b35:	b8 01 00 00 00       	mov    $0x1,%eax
+    1b3a:	e8 f1 f4 ff ff       	call   1030 <printf@plt>
+    1b3f:	eb 55                	jmp    1b96 <_ZN7BinTree17printCurrentLevelEP7BinNodei+0xaa>
+    1b41:	83 7d dc 01          	cmpl   $0x1,-0x24(%rbp)
+    1b45:	7e 4f                	jle    1b96 <_ZN7BinTree17printCurrentLevelEP7BinNodei+0xaa>
+    1b47:	8b 45 dc             	mov    -0x24(%rbp),%eax
+    1b4a:	8d 58 ff             	lea    -0x1(%rax),%ebx
+    1b4d:	48 8b 45 e0          	mov    -0x20(%rbp),%rax
+    1b51:	48 89 c7             	mov    %rax,%rdi
+    1b54:	e8 ab f6 ff ff       	call   1204 <_ZN7BinNode7getLeftEv>
+    1b59:	48 89 c1             	mov    %rax,%rcx
+    1b5c:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1b60:	89 da                	mov    %ebx,%edx
+    1b62:	48 89 ce             	mov    %rcx,%rsi
+    1b65:	48 89 c7             	mov    %rax,%rdi
+    1b68:	e8 7f ff ff ff       	call   1aec <_ZN7BinTree17printCurrentLevelEP7BinNodei>
+    1b6d:	8b 45 dc             	mov    -0x24(%rbp),%eax
+    1b70:	8d 58 ff             	lea    -0x1(%rax),%ebx
+    1b73:	48 8b 45 e0          	mov    -0x20(%rbp),%rax
+    1b77:	48 89 c7             	mov    %rax,%rdi
+    1b7a:	e8 9b f6 ff ff       	call   121a <_ZN7BinNode8getRightEv>
+    1b7f:	48 89 c1             	mov    %rax,%rcx
+    1b82:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1b86:	89 da                	mov    %ebx,%edx
+    1b88:	48 89 ce             	mov    %rcx,%rsi
+    1b8b:	48 89 c7             	mov    %rax,%rdi
+    1b8e:	e8 59 ff ff ff       	call   1aec <_ZN7BinTree17printCurrentLevelEP7BinNodei>
+    1b93:	eb 01                	jmp    1b96 <_ZN7BinTree17printCurrentLevelEP7BinNodei+0xaa>
+    1b95:	90                   	nop
+    1b96:	48 8b 5d f8          	mov    -0x8(%rbp),%rbx
+    1b9a:	c9                   	leave  
+    1b9b:	c3                   	ret    
+
+0000000000001b9c <main>:
+    1b9c:	f3 0f 1e fa          	endbr64 
+    1ba0:	55                   	push   %rbp
+    1ba1:	48 89 e5             	mov    %rsp,%rbp
+    1ba4:	41 54                	push   %r12
+    1ba6:	53                   	push   %rbx
+    1ba7:	48 83 ec 20          	sub    $0x20,%rsp
+    1bab:	89 7d dc             	mov    %edi,-0x24(%rbp)
+    1bae:	48 89 75 d0          	mov    %rsi,-0x30(%rbp)
+    1bb2:	bf 08 00 00 00       	mov    $0x8,%edi
+    1bb7:	e8 a4 f4 ff ff       	call   1060 <_Znwm@plt>
+    1bbc:	48 89 c3             	mov    %rax,%rbx
+    1bbf:	48 89 df             	mov    %rbx,%rdi
+    1bc2:	e8 c9 f6 ff ff       	call   1290 <_ZN7BinTreeC1Ev>
+    1bc7:	48 89 5d e8          	mov    %rbx,-0x18(%rbp)
+    1bcb:	48 8b 15 6e 04 00 00 	mov    0x46e(%rip),%rdx        # 2040 <_IO_stdin_used+0x40>
+    1bd2:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1bd6:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    1bdb:	48 89 c7             	mov    %rax,%rdi
+    1bde:	e8 49 fb ff ff       	call   172c <_ZN7BinTree6insertEd>
+    1be3:	48 8b 15 5e 04 00 00 	mov    0x45e(%rip),%rdx        # 2048 <_IO_stdin_used+0x48>
+    1bea:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1bee:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    1bf3:	48 89 c7             	mov    %rax,%rdi
+    1bf6:	e8 31 fb ff ff       	call   172c <_ZN7BinTree6insertEd>
+    1bfb:	48 8b 15 4e 04 00 00 	mov    0x44e(%rip),%rdx        # 2050 <_IO_stdin_used+0x50>
+    1c02:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1c06:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    1c0b:	48 89 c7             	mov    %rax,%rdi
+    1c0e:	e8 19 fb ff ff       	call   172c <_ZN7BinTree6insertEd>
+    1c13:	48 8b 15 3e 04 00 00 	mov    0x43e(%rip),%rdx        # 2058 <_IO_stdin_used+0x58>
+    1c1a:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1c1e:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    1c23:	48 89 c7             	mov    %rax,%rdi
+    1c26:	e8 01 fb ff ff       	call   172c <_ZN7BinTree6insertEd>
+    1c2b:	48 8b 15 2e 04 00 00 	mov    0x42e(%rip),%rdx        # 2060 <_IO_stdin_used+0x60>
+    1c32:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1c36:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    1c3b:	48 89 c7             	mov    %rax,%rdi
+    1c3e:	e8 e9 fa ff ff       	call   172c <_ZN7BinTree6insertEd>
+    1c43:	48 8b 15 1e 04 00 00 	mov    0x41e(%rip),%rdx        # 2068 <_IO_stdin_used+0x68>
+    1c4a:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1c4e:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    1c53:	48 89 c7             	mov    %rax,%rdi
+    1c56:	e8 d1 fa ff ff       	call   172c <_ZN7BinTree6insertEd>
+    1c5b:	48 8b 15 0e 04 00 00 	mov    0x40e(%rip),%rdx        # 2070 <_IO_stdin_used+0x70>
+    1c62:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1c66:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    1c6b:	48 89 c7             	mov    %rax,%rdi
+    1c6e:	e8 b9 fa ff ff       	call   172c <_ZN7BinTree6insertEd>
+    1c73:	48 8b 15 fe 03 00 00 	mov    0x3fe(%rip),%rdx        # 2078 <_IO_stdin_used+0x78>
+    1c7a:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1c7e:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    1c83:	48 89 c7             	mov    %rax,%rdi
+    1c86:	e8 a1 fa ff ff       	call   172c <_ZN7BinTree6insertEd>
+    1c8b:	48 8b 15 ee 03 00 00 	mov    0x3ee(%rip),%rdx        # 2080 <_IO_stdin_used+0x80>
+    1c92:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1c96:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    1c9b:	48 89 c7             	mov    %rax,%rdi
+    1c9e:	e8 89 fa ff ff       	call   172c <_ZN7BinTree6insertEd>
+    1ca3:	48 8b 15 de 03 00 00 	mov    0x3de(%rip),%rdx        # 2088 <_IO_stdin_used+0x88>
+    1caa:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1cae:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    1cb3:	48 89 c7             	mov    %rax,%rdi
+    1cb6:	e8 71 fa ff ff       	call   172c <_ZN7BinTree6insertEd>
+    1cbb:	48 8b 15 ce 03 00 00 	mov    0x3ce(%rip),%rdx        # 2090 <_IO_stdin_used+0x90>
+    1cc2:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1cc6:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    1ccb:	48 89 c7             	mov    %rax,%rdi
+    1cce:	e8 59 fa ff ff       	call   172c <_ZN7BinTree6insertEd>
+    1cd3:	48 8b 15 be 03 00 00 	mov    0x3be(%rip),%rdx        # 2098 <_IO_stdin_used+0x98>
+    1cda:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1cde:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    1ce3:	48 89 c7             	mov    %rax,%rdi
+    1ce6:	e8 41 fa ff ff       	call   172c <_ZN7BinTree6insertEd>
+    1ceb:	48 8b 15 ae 03 00 00 	mov    0x3ae(%rip),%rdx        # 20a0 <_IO_stdin_used+0xa0>
+    1cf2:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1cf6:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    1cfb:	48 89 c7             	mov    %rax,%rdi
+    1cfe:	e8 29 fa ff ff       	call   172c <_ZN7BinTree6insertEd>
+    1d03:	48 8b 15 9e 03 00 00 	mov    0x39e(%rip),%rdx        # 20a8 <_IO_stdin_used+0xa8>
+    1d0a:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1d0e:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    1d13:	48 89 c7             	mov    %rax,%rdi
+    1d16:	e8 11 fa ff ff       	call   172c <_ZN7BinTree6insertEd>
+    1d1b:	48 8b 15 8e 03 00 00 	mov    0x38e(%rip),%rdx        # 20b0 <_IO_stdin_used+0xb0>
+    1d22:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1d26:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    1d2b:	48 89 c7             	mov    %rax,%rdi
+    1d2e:	e8 f9 f9 ff ff       	call   172c <_ZN7BinTree6insertEd>
+    1d33:	48 8b 15 7e 03 00 00 	mov    0x37e(%rip),%rdx        # 20b8 <_IO_stdin_used+0xb8>
+    1d3a:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1d3e:	66 48 0f 6e c2       	movq   %rdx,%xmm0
+    1d43:	48 89 c7             	mov    %rax,%rdi
+    1d46:	e8 e1 f9 ff ff       	call   172c <_ZN7BinTree6insertEd>
+    1d4b:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1d4f:	48 89 c7             	mov    %rax,%rdi
+    1d52:	e8 79 f5 ff ff       	call   12d0 <_ZN7BinTree8preOrderEv>
+    1d57:	bf 0a 00 00 00       	mov    $0xa,%edi
+    1d5c:	e8 1f f3 ff ff       	call   1080 <putchar@plt>
+    1d61:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1d65:	48 89 c7             	mov    %rax,%rdi
+    1d68:	e8 43 f6 ff ff       	call   13b0 <_ZN7BinTree7inOrderEv>
+    1d6d:	bf 0a 00 00 00       	mov    $0xa,%edi
+    1d72:	e8 09 f3 ff ff       	call   1080 <putchar@plt>
+    1d77:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1d7b:	48 89 c7             	mov    %rax,%rdi
+    1d7e:	e8 0d f7 ff ff       	call   1490 <_ZN7BinTree9postOrderEv>
+    1d83:	bf 0a 00 00 00       	mov    $0xa,%edi
+    1d88:	e8 f3 f2 ff ff       	call   1080 <putchar@plt>
+    1d8d:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    1d91:	48 89 c7             	mov    %rax,%rdi
+    1d94:	e8 f7 fb ff ff       	call   1990 <_ZN7BinTree11destroyTreeEv>
+    1d99:	48 8b 5d e8          	mov    -0x18(%rbp),%rbx
+    1d9d:	48 85 db             	test   %rbx,%rbx
+    1da0:	74 15                	je     1db7 <main+0x21b>
+    1da2:	48 89 df             	mov    %rbx,%rdi
+    1da5:	e8 00 f5 ff ff       	call   12aa <_ZN7BinTreeD1Ev>
+    1daa:	be 08 00 00 00       	mov    $0x8,%esi
+    1daf:	48 89 df             	mov    %rbx,%rdi
+    1db2:	e8 b9 f2 ff ff       	call   1070 <_ZdlPvm@plt>
+    1db7:	b8 00 00 00 00       	mov    $0x0,%eax
+    1dbc:	eb 1f                	jmp    1ddd <main+0x241>
+    1dbe:	f3 0f 1e fa          	endbr64 
+    1dc2:	49 89 c4             	mov    %rax,%r12
+    1dc5:	be 08 00 00 00       	mov    $0x8,%esi
+    1dca:	48 89 df             	mov    %rbx,%rdi
+    1dcd:	e8 9e f2 ff ff       	call   1070 <_ZdlPvm@plt>
+    1dd2:	4c 89 e0             	mov    %r12,%rax
+    1dd5:	48 89 c7             	mov    %rax,%rdi
+    1dd8:	e8 c3 f2 ff ff       	call   10a0 <_Unwind_Resume@plt>
+    1ddd:	48 83 c4 20          	add    $0x20,%rsp
+    1de1:	5b                   	pop    %rbx
+    1de2:	41 5c                	pop    %r12
+    1de4:	5d                   	pop    %rbp
+    1de5:	c3                   	ret    
+
+0000000000001de6 <_Z41__static_initialization_and_destruction_0ii>:
+    1de6:	f3 0f 1e fa          	endbr64 
+    1dea:	55                   	push   %rbp
+    1deb:	48 89 e5             	mov    %rsp,%rbp
+    1dee:	48 83 ec 10          	sub    $0x10,%rsp
+    1df2:	89 7d fc             	mov    %edi,-0x4(%rbp)
+    1df5:	89 75 f8             	mov    %esi,-0x8(%rbp)
+    1df8:	83 7d fc 01          	cmpl   $0x1,-0x4(%rbp)
+    1dfc:	75 3b                	jne    1e39 <_Z41__static_initialization_and_destruction_0ii+0x53>
+    1dfe:	81 7d f8 ff ff 00 00 	cmpl   $0xffff,-0x8(%rbp)
+    1e05:	75 32                	jne    1e39 <_Z41__static_initialization_and_destruction_0ii+0x53>
+    1e07:	48 8d 05 14 22 00 00 	lea    0x2214(%rip),%rax        # 4022 <_ZStL8__ioinit>
+    1e0e:	48 89 c7             	mov    %rax,%rdi
+    1e11:	e8 7a f2 ff ff       	call   1090 <_ZNSt8ios_base4InitC1Ev@plt>
+    1e16:	48 8d 05 eb 21 00 00 	lea    0x21eb(%rip),%rax        # 4008 <__dso_handle>
+    1e1d:	48 89 c2             	mov    %rax,%rdx
+    1e20:	48 8d 05 fb 21 00 00 	lea    0x21fb(%rip),%rax        # 4022 <_ZStL8__ioinit>
+    1e27:	48 89 c6             	mov    %rax,%rsi
+    1e2a:	48 8b 05 c7 21 00 00 	mov    0x21c7(%rip),%rax        # 3ff8 <_ZNSt8ios_base4InitD1Ev@GLIBCXX_3.4>
+    1e31:	48 89 c7             	mov    %rax,%rdi
+    1e34:	e8 17 f2 ff ff       	call   1050 <__cxa_atexit@plt>
+    1e39:	90                   	nop
+    1e3a:	c9                   	leave  
+    1e3b:	c3                   	ret    
+
+0000000000001e3c <_GLOBAL__sub_I_main>:
+    1e3c:	f3 0f 1e fa          	endbr64 
+    1e40:	55                   	push   %rbp
+    1e41:	48 89 e5             	mov    %rsp,%rbp
+    1e44:	be ff ff 00 00       	mov    $0xffff,%esi
+    1e49:	bf 01 00 00 00       	mov    $0x1,%edi
+    1e4e:	e8 93 ff ff ff       	call   1de6 <_Z41__static_initialization_and_destruction_0ii>
+    1e53:	5d                   	pop    %rbp
+    1e54:	c3                   	ret    
+
+0000000000001e55 <spreOrder>:
+    1e55:	48 31 c0             	xor    %rax,%rax
+    1e58:	c3                   	ret    
+
+0000000000001e59 <sinOrder>:
+    1e59:	48 31 c0             	xor    %rax,%rax
+    1e5c:	c3                   	ret    
+
+0000000000001e5d <spostOrder>:
+    1e5d:	48 83 ff 00          	cmp    $0x0,%rdi
+    1e61:	74 1f                	je     1e82 <return>
+    1e63:	57                   	push   %rdi
+    1e64:	48 8b 3f             	mov    (%rdi),%rdi
+    1e67:	e8 f1 ff ff ff       	call   1e5d <spostOrder>
+    1e6c:	5f                   	pop    %rdi
+    1e6d:	57                   	push   %rdi
+    1e6e:	48 8b 7f 70          	mov    0x70(%rdi),%rdi
+    1e72:	e8 e6 ff ff ff       	call   1e5d <spostOrder>
+    1e77:	5f                   	pop    %rdi
+    1e78:	f2 0f 10 47 08       	movsd  0x8(%rdi),%xmm0
+    1e7d:	e8 5b 00 00 00       	call   1edd <display>
+
+0000000000001e82 <return>:
+    1e82:	c3                   	ret    
+
+0000000000001e83 <sInsert>:
+    1e83:	55                   	push   %rbp
+    1e84:	48 89 e5             	mov    %rsp,%rbp
+    1e87:	41 54                	push   %r12
+    1e89:	41 55                	push   %r13
+    1e8b:	41 56                	push   %r14
+    1e8d:	49 89 fc             	mov    %rdi,%r12
+    1e90:	49 89 f5             	mov    %rsi,%r13
+    1e93:	f2 41 0f 10 06       	movsd  (%r14),%xmm0
+    1e98:	49 8b 04 24          	mov    (%r12),%rax
+    1e9c:	48 85 c0             	test   %rax,%rax
+    1e9f:	74 2c                	je     1ecd <insert_root>
+
+0000000000001ea1 <insert_loop>:
+    1ea1:	48 83 c0 08          	add    $0x8,%rax
+    1ea5:	f2 0f 10 08          	movsd  (%rax),%xmm1
+    1ea9:	66 0f 2f c8          	comisd %xmm0,%xmm1
+    1ead:	77 02                	ja     1eb1 <greater>
+    1eaf:	72 0f                	jb     1ec0 <less>
+
+0000000000001eb1 <greater>:
+    1eb1:	48 8b 40 70          	mov    0x70(%rax),%rax
+    1eb5:	48 85 c0             	test   %rax,%rax
+    1eb8:	75 e7                	jne    1ea1 <insert_loop>
+    1eba:	4c 89 68 70          	mov    %r13,0x70(%rax)
+    1ebe:	eb 11                	jmp    1ed1 <end_insert>
+
+0000000000001ec0 <less>:
+    1ec0:	48 8b 00             	mov    (%rax),%rax
+    1ec3:	48 85 c0             	test   %rax,%rax
+    1ec6:	75 d9                	jne    1ea1 <insert_loop>
+    1ec8:	4c 89 28             	mov    %r13,(%rax)
+    1ecb:	eb 04                	jmp    1ed1 <end_insert>
+
+0000000000001ecd <insert_root>:
+    1ecd:	4d 89 2c 24          	mov    %r13,(%r12)
+
+0000000000001ed1 <end_insert>:
+    1ed1:	41 5e                	pop    %r14
+    1ed3:	41 5d                	pop    %r13
+    1ed5:	41 5c                	pop    %r12
+    1ed7:	5d                   	pop    %rbp
+    1ed8:	c3                   	ret    
+
+0000000000001ed9 <sdestroyTree>:
+    1ed9:	48 31 c0             	xor    %rax,%rax
+    1edc:	c3                   	ret    
+
+0000000000001edd <display>:
+    1edd:	55                   	push   %rbp
+    1ede:	48 89 e5             	mov    %rsp,%rbp
+    1ee1:	51                   	push   %rcx
+    1ee2:	48 83 c7 08          	add    $0x8,%rdi
+    1ee6:	f2 0f 10 07          	movsd  (%rdi),%xmm0
+    1eea:	f2 0f 59 c0          	mulsd  %xmm0,%xmm0
+    1eee:	48 8d 3d 23 21 00 00 	lea    0x2123(%rip),%rdi        # 4018 <message>
+    1ef5:	b8 01 00 00 00       	mov    $0x1,%eax
+    1efa:	e8 31 f1 ff ff       	call   1030 <printf@plt>
+    1eff:	59                   	pop    %rcx
+    1f00:	5d                   	pop    %rbp
+    1f01:	c3                   	ret    
+
+Disassembly of section .fini:
+
+0000000000001f04 <_fini>:
+    1f04:	f3 0f 1e fa          	endbr64 
+    1f08:	48 83 ec 08          	sub    $0x8,%rsp
+    1f0c:	48 83 c4 08          	add    $0x8,%rsp
+    1f10:	c3                   	ret    
